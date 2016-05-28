@@ -2,7 +2,7 @@ After receiving [[Connectivity register]] capability message from `WiseSnail`,
 
 `IoTGWHandlerV2` remove `{"susiCommData":{"infoSpec":`, then pass this message to `WiseAgent
 `
-copy below JSON format to [JSON viewer](http://jsonviewer.stack.hu/)
+
 
 ```json
 {"susiCommData":{"infoSpec":
@@ -33,3 +33,5 @@ copy below JSON format to [JSON viewer](http://jsonviewer.stack.hu/)
 }
 }}
 ```
+
+Noet: copy above JSON format to [JSON viewer](http://jsonviewer.stack.hu/) for checking JSON format
