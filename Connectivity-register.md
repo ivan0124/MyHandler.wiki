@@ -1,4 +1,4 @@
-capability topic: [[/cagent/admin/+/agentactionreq]]
+capability topic: [[agentactionreq]]
 [/cagent/admin/+/agentactionreq](http://google.com)
 
 ```json
