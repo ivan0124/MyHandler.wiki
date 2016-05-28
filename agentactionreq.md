@@ -1,3 +1,4 @@
+example:
 ```json
 {"susiCommData":{"infoSpec":
 {
