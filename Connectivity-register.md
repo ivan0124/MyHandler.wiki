@@ -1,5 +1,4 @@
-capability topic: [[agentactionreq]]
-[/cagent/admin/+/agentactionreq](http://google.com)
+capability topic: [/cagent/admin/+/agentactionreq](https://github.com/ivan0124/MyHandler/wiki/agentactionreq)
 
 ```json
 {"susiCommData":{"infoSpec":
