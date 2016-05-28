@@ -1,4 +1,5 @@
 ```json
+{"susiCommData":{"infoSpec":
 {
 "IoTGW":
     {"Ethernet":
@@ -40,4 +41,5 @@
      "ver":1
     }
 }
+}}
 ```
