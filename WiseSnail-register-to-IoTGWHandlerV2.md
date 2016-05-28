@@ -1,0 +1,2 @@
+* [[Connectivity register]]
+* [[SensorHub register]]
