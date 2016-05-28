@@ -1,4 +1,4 @@
-capability topic: [/cagent/admin/+/agentactionreq](https://github.com/ivan0124/MyHandler/wiki/agentactionreq)
+connectivity capability topic example: [/cagent/admin/+/agentactionreq](https://github.com/ivan0124/MyHandler/wiki/agentactionreq)
 
 copy below JSON format to [JSON viewer](http://jsonviewer.stack.hu/)
 
