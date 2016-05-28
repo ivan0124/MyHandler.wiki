@@ -2,7 +2,7 @@
 
 1. [[Register]]
 
-Connectivity | Sensor Hub
+Connectivity | topic
 ------------ | -------------
-[[Connectivity Register]] | Content from cell 2
+[[Connectivity Register]] | [/cagent/admin/+/agentactionreq](https://github.com/ivan0124/MyHandler/wiki/agentactionreq)
 Content in the first column | Content in the second column
