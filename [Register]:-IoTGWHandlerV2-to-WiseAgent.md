@@ -5,7 +5,7 @@ After receiving [[Connectivity register]] capability message from `WiseSnail`,
 
 For example, 
 
-we have below message before removing `{"susiCommData":{"infoSpec":`,
+we have below message from `WiseSnail` removing `{"susiCommData":{"infoSpec":`,
 ```json
 {"susiCommData":{"infoSpec":
 {
@@ -36,7 +36,7 @@ we have below message before removing `{"susiCommData":{"infoSpec":`,
 }}
 ```
 
-After remove `{"susiCommData":{"infoSpec":`,
+After remove `{"susiCommData":{"infoSpec":`, we will pass below message to `WiseAgent`
 ```json
 {
 "IoTGW":
