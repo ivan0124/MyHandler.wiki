@@ -1,3 +1,5 @@
+After receiving [[Connectivity register]] capability message from `WiseSnail`,
+
 copy below JSON format to [JSON viewer](http://jsonviewer.stack.hu/)
 
 ```json
