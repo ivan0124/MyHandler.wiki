@@ -2,7 +2,7 @@
 
 1. [[Register]]
 
-First Header | Second Header
+Connectivity | Sensor Hub
 ------------ | -------------
 Content from cell 1 | Content from cell 2
 Content in the first column | Content in the second column
