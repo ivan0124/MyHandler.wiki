@@ -1,4 +1,4 @@
-capability topic: [[/cagent/admin/0000080027549737/agentactionreq]]
+capability topic: [[/cagent/admin/+/agentactionreq]]
 
 ```json
 {"susiCommData":{"infoSpec":
