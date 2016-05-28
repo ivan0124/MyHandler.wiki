@@ -1,4 +1,5 @@
 #Register
+MQTT topic: [[/cagent/admin/+/agentinfoack]]
 
 1. [[ [Register]: WiseSnail to IoTGWHandlerV2]]
 2. [[ [Register]: IoTGWHandlerV2 to WiseAgent]]
