@@ -1,10 +1,10 @@
 ![result link](https://github.com/ivan0124/MyHandler/blob/master/image/register_connectivity_capability_20160528.png)
 
-check the connectivity capability topic example: [/cagent/admin/+/agentactionreq](https://github.com/ivan0124/MyHandler/wiki/agentactionreq)
+* check the connectivity capability topic example: [/cagent/admin/+/agentactionreq](https://github.com/ivan0124/MyHandler/wiki/agentactionreq)
 
-After receiving `agentactionreq` from `WiseSnail`, 
+* After receiving `agentactionreq` from `WiseSnail`, 
 
-`IoTGWHandlerV2` need to reassemble connectivity capability for `WiseAgent`.
+  `IoTGWHandlerV2` need to reassemble connectivity capability for `WiseAgent`.
 
-Please check [[ [Register]: IoTGWHandlerV2 to WiseAgent]] for detail.
+  Please check [[ [Register]: IoTGWHandlerV2 to WiseAgent]] for detail.
 
