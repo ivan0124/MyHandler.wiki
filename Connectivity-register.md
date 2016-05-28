@@ -1,3 +1,5 @@
+[[/cagent/admin/0000080027549737/agentactionreq]]
+
 ```json
 {"susiCommData":{"infoSpec":
 {
