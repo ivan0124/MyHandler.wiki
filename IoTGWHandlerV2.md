@@ -1,1 +1,1 @@
-Welcome to the MyHandler wiki!
+1. [[Register]]
