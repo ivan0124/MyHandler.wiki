@@ -4,7 +4,7 @@
 
 * After receiving `agentactionreq` from `WiseSnail`, 
 
-  `IoTGWHandlerV2` need to reassemble connectivity capability for `WiseAgent`.
+ `IoTGWHandlerV2` need to reassemble connectivity capability for `WiseAgent`.
 
-  Please check [[ [Register]: IoTGWHandlerV2 to WiseAgent]] for detail.
+ Please check [[ [Register]: IoTGWHandlerV2 to WiseAgent]] for detail.
 
