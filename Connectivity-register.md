@@ -4,5 +4,5 @@ connectivity capability topic example: [/cagent/admin/+/agentactionreq](https://
 
 After receiving, IoTGWHandlerV2 need to reassemble connectivity capability to WiseAgent.
 
-Please check [[ [Register]: IoTGWHandlerV2 to WiseAgent]] for detail
+Please check [[ [Register]: IoTGWHandlerV2 to WiseAgent]] for detail.
 
