@@ -1,0 +1,19 @@
+* Role Definition
+<pre>
+IoT Gateway (IoTGW)   : Advantech IoT Gateway Solution (ex: IDP UTX-3115, WISE-3310)
+Sensor Hub  (SenHub)  : The ending unique device with sensors ( ex: wsn's sensor mote, sub-1g's sensor hub )
+Sensor      (Sen)     : General sensor device (ex: Temperature, CO2, ...)
+</pre>
+
+* Data Type   (type)
+<pre>
+                   Range (Optional)
+i  : Integrate        o 
+b  : Bool             x 
+d  : Decimal          o
+e  : Enum             o
+sv : String           o
+h  : Hexadecimal      o
+o  : octet-stream     o ( size/length of data )
+
+</pre>
