@@ -1,3 +1,3 @@
 #Register
 MQTT topic: [[/cagent/admin/+/agentinfoack]]
-* [[deviceinfo]]
+* [[ [Connectivity Update]: IoTGWHandlerV2 to WiseAgent]]
