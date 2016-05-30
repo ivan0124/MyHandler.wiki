@@ -28,9 +28,9 @@ w  : Write-only
 
 * Health Status (Health) v -100 ~ 100
 <pre>
-Good     :    above 80
-Average  :    50 ~ 80
-Bad      :    below 50
-Off line :    -1
-Fault	 :    -100
+Good     :  above 80
+Average  :  50 ~ 80
+Bad      :  below 50
+Off line :  -1
+Fault	 :  -100
 </pre>
