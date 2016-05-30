@@ -1,4 +1,4 @@
-After receiving [[Connectivity Update]] capability message from `WiseSnail`,
+* After receiving [[Connectivity Update]] capability message from `WiseSnail`,
 
 `IoTGWHandlerV2` remove `{"susiCommData":{"data":`, then pass this message to `WiseAgent
 `
@@ -62,6 +62,6 @@ After remove `{"susiCommData":{"data":`, we will pass below message to `WiseAgen
 }
 ```
 
-Noet: copy above JSON format to [JSON viewer](http://jsonviewer.stack.hu/) for checking JSON format
+* Noet: copy above JSON format to [JSON viewer](http://jsonviewer.stack.hu/) for checking JSON format
 
 check [[Advantech IoT Sensor Format]] for data format detail 
