@@ -1,0 +1,20 @@
+
+{"Ethernet":
+    {"Ethernet0":
+        {"Info":
+            {"e":[
+                 {"n":"SenHubList","sv":"0007080027549737"},
+                 {"n":"Neighbor","sv":""},
+                 {"n":"Health","v":100},
+                 {"n":"Name","sv":"Ethernet0","asm":"r"},
+                 {"n":"sw","sv":"1.2.1.12"},
+                 {"n":"reset","bv":0}],
+             "bn":"Info"
+            },
+         "bn":"0007080027549737",
+         "ver":1
+        },
+     "bn":"Ethernet"
+    },
+ "ver":1
+}
