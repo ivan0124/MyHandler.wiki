@@ -6,7 +6,7 @@ Sensor Hub  (SenHub)  : The ending unique device with sensors
 Sensor      (Sen)     : General sensor device (ex: Temperature, CO2, ...)
 </pre>
 
-* Data Type   (type)
+* Data Type   (`type`)
 <pre>
                    Range (Optional)
 i  : Integrate        o 
