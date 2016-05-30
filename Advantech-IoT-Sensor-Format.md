@@ -46,3 +46,8 @@ Topology : Interface(connectivity) list all network mesh information.
 ipso
 allseen
 </pre>
+
+* Extend Information (`exten`)
+<pre>
+exten: extend extra information in JSON format 
+</pre>  
