@@ -1,1 +1,1 @@
-Welcome to the MyHandler wiki!
+[[IoTGWHandlerV2]]
