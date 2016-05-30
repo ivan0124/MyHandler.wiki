@@ -50,4 +50,19 @@ allseen
 * Extend Information (`exten`)
 <pre>
 exten: extend extra information in JSON format 
-</pre>  
+</pre> 
+
+* Communication Type ('ConType')
+<pre>
+- WSN                      
+- Zigbee                
+- Ble
+- Bt
+- 3G
+- WiFi
+- Sub-1G
+- USB
+- Power-line
+- Ethernet
+- others
+</pre> 
