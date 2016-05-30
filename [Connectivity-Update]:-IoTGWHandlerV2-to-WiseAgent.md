@@ -37,7 +37,7 @@ we have below message from `WiseSnail` removing `{"susiCommData":{"data":`,
 }}
 ```
 
-After remove `{"susiCommData":{"infoSpec":`, we will pass below message to `WiseAgent`
+After remove `{"susiCommData":{"data":`, we will pass below message to `WiseAgent`
 ```json
 {"IoTGW":
     {"Ethernet":
