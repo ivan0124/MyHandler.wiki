@@ -1,4 +1,4 @@
-* Role Definition
+* Role Definition (`IoTGW`, `SenHub`, `Sen`)
 <pre>
 IoT Gateway (IoTGW)   : Advantech IoT Gateway Solution (ex: IDP UTX-3115, WISE-3310)
 Sensor Hub  (SenHub)  : The ending unique device with sensors 
