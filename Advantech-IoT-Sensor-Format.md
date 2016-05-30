@@ -34,3 +34,5 @@ Bad      :  below 50
 Off line :  -1
 Fault	 :  -100
 </pre>
+
+* `Neighbor`: List devices which connect with this interface(connectivity) or SenHub
