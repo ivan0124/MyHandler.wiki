@@ -25,6 +25,7 @@ rw : Read/Write
 r  : Read-only
 w  : Write-only 
 </pre>
+example: {"n":"Health","v":80,"asm":"r"}
 
 * Health Status (`Health`) v: -100 ~ 100
 <pre>
@@ -34,7 +35,7 @@ Bad      :  below 50
 Off line :  -1
 Fault	 :  -100
 </pre>
-[[Health JSON format example]]
+example: {"n":"Health","v":80,"asm":"r"}
 
 * Network Mesh (`Neighbor`, `Topology`)
 <pre>
