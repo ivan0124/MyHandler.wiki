@@ -1,11 +1,11 @@
 After receiving [[Connectivity Update]] capability message from `WiseSnail`,
 
-`IoTGWHandlerV2` remove `{"susiCommData":{"infoSpec":`, then pass this message to `WiseAgent
+`IoTGWHandlerV2` remove `{"susiCommData":{"data":`, then pass this message to `WiseAgent
 `
 
 For example, 
 
-we have below message from `WiseSnail` removing `{"susiCommData":{"infoSpec":`,
+we have below message from `WiseSnail` removing `{"susiCommData":{"data":`,
 ```json
 {"susiCommData":{"data":
     {"IoTGW":
