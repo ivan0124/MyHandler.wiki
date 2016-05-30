@@ -55,14 +55,14 @@ exten: extend extra information in JSON format
 * Communication Type ('ConType')
 <pre>
 WSN          : Wireless Sensor Network                      
-Zigbee                
-Ble
+Zigbee       : Zigbee         
+Ble          : Ble
 Bt           : Bluetooth
-3G
-WiFi
-Sub-1G
-USB
-Power-line
-Ethernet
-others
+3G           : 3G
+WiFi         : WiFi
+Sub-1G       : Sub-1G
+USB          : USB
+Power-line   : Power-line
+Ethernet     : Ethernet
+others       : other
 </pre> 
