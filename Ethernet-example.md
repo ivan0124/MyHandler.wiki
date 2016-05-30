@@ -1,4 +1,4 @@
-
+```json
 {"Ethernet":
     {"Ethernet0":
         {"Info":
@@ -18,3 +18,4 @@
     },
  "ver":1
 }
+```
