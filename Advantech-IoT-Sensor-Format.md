@@ -21,16 +21,16 @@ o  : octet-stream     o ( size/length of data )
 
 * Access Mode (`asm`)
 <pre>
-rw: Read/Write
-r:  Read-only
-w:  Write-only 
+rw : Read/Write
+r  : Read-only
+w  : Write-only 
 </pre>
 
 * Health Status (Health) v -100 ~ 100
 <pre>
-Good         above 80
-Average      50 ~ 80
-Bad          below 50
-Off line     -1
-Fault	     -100
+Good     :    above 80
+Average  :    50 ~ 80
+Bad      :    below 50
+Off line :    -1
+Fault	 :    -100
 </pre>
