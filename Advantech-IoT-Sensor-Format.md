@@ -20,7 +20,7 @@ o  : octet-stream     o ( size/length of data )
 
 * Access Mode (`asm`)
 <pre>
-rw: Read/Write                   
-r:  Read-only                    
+rw: Read/Write
+r:  Read-only
 w:  Write-only 
 </pre>
