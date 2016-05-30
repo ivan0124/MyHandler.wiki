@@ -54,7 +54,7 @@ allseen
 exten: extend extra information in JSON format 
 </pre> 
 
-* Communication Type ('ConType')
+* Communication Type (`ConType`)
 <pre>
 WSN          : Wireless Sensor Network                      
 Zigbee       : Zigbee         
