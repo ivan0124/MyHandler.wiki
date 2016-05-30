@@ -66,4 +66,5 @@ After remove `{"susiCommData":{"infoSpec":`, we will pass below message to `Wise
 ```
 
 * Noet: copy above JSON format to [JSON viewer](http://jsonviewer.stack.hu/) for checking JSON format
+
 check [[Advantech IoT Sensor Format]] for data format detail 
