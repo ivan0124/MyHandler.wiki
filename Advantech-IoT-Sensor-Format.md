@@ -17,3 +17,10 @@ h  : Hexadecimal      o
 o  : octet-stream     o ( size/length of data )
 
 </pre>
+
+* Access Mode (`asm`)
+<pre>
+rw: Read/Write                   
+r:  Read-only                    
+w:  Write-only 
+</pre>
