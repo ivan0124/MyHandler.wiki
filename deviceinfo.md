@@ -18,7 +18,8 @@ example:
 				 "ver":1
 				},
 			 "bn":"Ethernet"
-			},"ver":1
+			},
+		 "ver":1
 		}
 	},
 	"commCmd":2055,
