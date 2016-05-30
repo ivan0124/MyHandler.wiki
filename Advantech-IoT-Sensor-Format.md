@@ -40,3 +40,9 @@ Fault	 :  -100
 Neighbor : List devices which connect with this interface(connectivity) or SenHub
 Topology : Interface(connectivity) list all network mesh information.
 </pre>
+
+* Standard Format (`st`)
+<pre>
+ipso
+allseen
+</pre>
