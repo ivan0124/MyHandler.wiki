@@ -16,8 +16,8 @@ e  : Enum             o
 sv : String           o
 h  : Hexadecimal      o
 o  : octet-stream     o ( size/length of data )
-
 </pre>
+String example: {"n":"sw","sv":"1.0.0.1","asm":"r"}
 
 * Access Mode (`asm`)
 <pre>
