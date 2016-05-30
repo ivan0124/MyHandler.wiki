@@ -26,7 +26,7 @@ r  : Read-only
 w  : Write-only 
 </pre>
 
-* Health Status (`Health`) v -100 ~ 100
+* Health Status (`Health`) v: -100 ~ 100
 <pre>
 Good     :  above 80
 Average  :  50 ~ 80
@@ -34,6 +34,7 @@ Bad      :  below 50
 Off line :  -1
 Fault	 :  -100
 </pre>
+[[Health JSON format example]]
 
 * Network Mesh (`Neighbor`, `Topology`)
 <pre>
