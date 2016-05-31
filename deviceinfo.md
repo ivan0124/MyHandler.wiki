@@ -1,4 +1,4 @@
-connectivity `/cagent/admin/+/deviceinfo` MQTT message example from `WiseSnail`:
+Connectivity `/cagent/admin/+/deviceinfo` MQTT message example from `WiseSnail`:
 ```json
 {"susiCommData":{"data":
     {"IoTGW":
