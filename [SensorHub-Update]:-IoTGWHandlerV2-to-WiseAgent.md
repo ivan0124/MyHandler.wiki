@@ -1,4 +1,4 @@
-* After receiving [[SensorHub Register]] capability message from `WiseSnail`,
+* After receiving [[SensorHub Update]] capability message from `WiseSnail`,
 
 `IoTGWHandlerV2` remove `{"susiCommData":`, then pass this message to `WiseAgent
 `
