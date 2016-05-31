@@ -2,7 +2,7 @@
 
 `IoTGWHandlerV2` is a `WiseAgent` plugin which will receive MQTT message from `WiseSnail` and repack message to WiseAgent
 
-Function | MQTT topic
+Function | MQTT topic from WiseSnail
 ------------ | -------------
 [[Connectivity Register]] | [/cagent/admin/+/agentactionreq](https://github.com/ivan0124/MyHandler/wiki/agentactionreq)
 [[Connectivity Update]] | [/cagent/admin/+/deviceinfo](https://github.com/ivan0124/MyHandler/wiki/deviceinfo)
