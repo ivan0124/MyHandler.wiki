@@ -9,6 +9,6 @@ Function | MQTT broker topic
 [[SensorHub Register]] | [/cagent/admin/+/agentinfoack](https://github.com/ivan0124/MyHandler/wiki/agentinfoack)
 [[SensorHub Update]] | [/cagent/admin/+/deviceinfo](https://github.com/ivan0124/MyHandler/wiki/sensorhub_deviceinfo)
 [[SensorHub Disconnect]] | [[/cagent/admin/+/willmessage]]
-[[Get SensorHub data]] | 
+[[Get SensorHub data]] | [[/cagent/admin/+/agentcallbackreq]]
 [[Set SensorHub data]] | 
 
