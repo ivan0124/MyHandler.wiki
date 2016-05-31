@@ -1,4 +1,4 @@
-![result link](https://github.com/ivan0124/MyHandler/blob/master/image/sensorhub_register_flow_20160531_1.png)
+![result link](https://github.com/ivan0124/MyHandler/blob/master/image/connectivity_update_flow_20160531_1.png)
 
 * check the connectivity capability topic example: [/cagent/admin/+/deviceinfo](https://github.com/ivan0124/MyHandler/wiki/sensorhub_deviceinfo)
 
