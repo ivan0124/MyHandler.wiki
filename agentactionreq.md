@@ -28,3 +28,4 @@ example from WiseSnail:
 }
 }}
 ```
+check [[Advantech IoT Sensor Format]] for data format detail 
