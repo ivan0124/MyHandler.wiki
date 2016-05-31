@@ -1,4 +1,4 @@
-example from `WiseSnail`:
+/cagent/admin/+/agentactionreq example from `WiseSnail`:
 ```json
 {"susiCommData":{"infoSpec":
 {
