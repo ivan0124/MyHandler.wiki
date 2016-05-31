@@ -30,29 +30,20 @@ we have below message from `WiseSnail` removing `{"susiCommData":`,
 After remove `{"susiCommData"`, we will pass below message to `WiseAgent`
 ```json
 {
-"IoTGW":
-    {"Ethernet":
-        {"Ethernet0":
-             {"Info":
-                 {"e":
-                     [
-                         {"n":"SenHubList","sv":"","asm":"r"},
-                         {"n":"Neighbor","sv":"","asm":"r"},
-                         {"n":"Health","v":-1,"asm":"r"},
-                         {"n":"Name","sv":"LAN0","asm":"r"},
-                         {"n":"sw","sv":"1.4.5","asm":"r"},
-                         {"n":"reset","bv":0,"asm":"r"}
-                     ],
-                  "bn":"Info"
-                 },
-              "bn":"0000080027549727",
-              "ver":1
-            },
-         "bn":"Ethernet",
-         "ver":1
-        },
-     "ver":1
-    }
+    "devID":"0017000E40000001",
+	"hostname":"AAA",
+	"sn":"0017000E40000001",
+	"mac":"0017000E40000001",
+	"version":"3.1.23",
+	"type":"SenHub",
+	"product":"WISE-1020",
+	"manufacture":"",
+	"status":"1",
+	"commCmd":1,
+	"requestID":30002,
+	"agentID":"0017000E40000001",
+	"handlerName":"general",
+	"sendTS":160081026
 }
 ```
 
