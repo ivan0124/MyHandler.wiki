@@ -1,11 +1,11 @@
 * After receiving [[SensorHub Register]] capability message from `WiseSnail`,
 
-`IoTGWHandlerV2` remove `{"susiCommData":{"infoSpec":`, then pass this message to `WiseAgent
+`IoTGWHandlerV2` remove `{"susiCommData":`, then pass this message to `WiseAgent
 `
 
 For example, 
 
-we have below message from `WiseSnail` removing `{"susiCommData":{"infoSpec":`,
+we have below message from `WiseSnail` removing `{"susiCommData":`,
 ```json
 {"susiCommData":  
     {
@@ -27,7 +27,7 @@ we have below message from `WiseSnail` removing `{"susiCommData":{"infoSpec":`,
 }
 ```
 
-After remove `{"susiCommData":{"infoSpec":`, we will pass below message to `WiseAgent`
+After remove `{"susiCommData"`, we will pass below message to `WiseAgent`
 ```json
 {
 "IoTGW":
