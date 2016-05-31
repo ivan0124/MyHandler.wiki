@@ -6,4 +6,4 @@
 
  `IoTGWHandlerV2` need to reassemble connectivity capability for `WiseAgent`.
 
- Please check [[ [SensorHub Register]: IoTGWHandlerV2 to WiseAgent]] for detail.
+ Please check [[ [SensorHub Update]: IoTGWHandlerV2 to WiseAgent]] for detail.
