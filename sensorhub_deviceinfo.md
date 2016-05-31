@@ -1,3 +1,5 @@
+example from WiseSnail:
+```json
 {"susiCommData":{"data":
     {"SenHub":
 	    {"SenData":
@@ -40,3 +42,4 @@
 	"handlerName":"general",
 	"sendTS":134515906
 }}
+```
