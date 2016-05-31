@@ -43,3 +43,4 @@ SensorHub `/cagent/admin/+/deviceinfo` MQTT message example from `WiseSnail`:
 	"sendTS":134515906
 }}
 ```
+check [[Advantech IoT Sensor Format]] for data format detail 
