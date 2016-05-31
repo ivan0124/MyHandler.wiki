@@ -1,4 +1,4 @@
-example from WiseSnail:
+SensorHub `/cagent/admin/+/agentinfoack` MQTT message example from `WiseSnail`:
 ```json
 {"susiCommData":  
     {
