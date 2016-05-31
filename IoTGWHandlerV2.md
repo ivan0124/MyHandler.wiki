@@ -1,6 +1,6 @@
 ![result link](https://github.com/ivan0124/MyHandler/blob/master/image/device_relationship.png)
 
-1. [[Register]]
+`IoTGWHandlerV2` is a plugin which will receive MQTT message from `WiseSnail` and repack message to `WiseAgent`
 
 Function | MQTT topic
 ------------ | -------------
