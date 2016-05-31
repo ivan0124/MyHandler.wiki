@@ -10,5 +10,5 @@ Function | MQTT broker topic
 [[SensorHub Update]] | [/cagent/admin/+/deviceinfo](https://github.com/ivan0124/MyHandler/wiki/sensorhub_deviceinfo)
 [[SensorHub Disconnect]] | [[/cagent/admin/+/willmessage]]
 [[Get SensorHub data]] | [[/cagent/admin/+/agentcallbackreq]]
-[[Set SensorHub data]] | 
+[[Set SensorHub data]] | [[/cagent/admin/+/agentcallbackreq]]
 
