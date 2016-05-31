@@ -29,3 +29,4 @@ example from WiseSnail:
 	"sendTS":160081021
 }}
 ```
+check [[Advantech IoT Sensor Format]] for data format detail 
