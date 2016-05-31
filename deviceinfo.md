@@ -1,4 +1,4 @@
-example:
+example from WiseSnail:
 ```json
 {"susiCommData":{"data":
     {"IoTGW":
