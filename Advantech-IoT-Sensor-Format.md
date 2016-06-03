@@ -1,3 +1,5 @@
+Advantech IoT Sensor Format follow the [Sensor Markup Language (SENML)](https://tools.ietf.org/html/draft-jennings-senml-08)
+
 * Role Definition (`IoTGW`, `SenHub`, `Sen`)
 <pre>
 IoT Gateway (IoTGW)   : Advantech IoT Gateway Solution (ex: IDP UTX-3115, WISE-3310)
