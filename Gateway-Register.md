@@ -2,7 +2,7 @@
 
 * check the connectivity register topic example: [/cagent/admin/\<devID\>/agentactionreq](https://github.com/ivan0124/MyHandler/wiki/agentactionreq)
 
-* After receiving [/cagent/admin/+/agentactionreq](https://github.com/ivan0124/MyHandler/wiki/agentactionreq) from `WiseSnail`, 
+* After receiving [/cagent/admin/\<devID\>/agentactionreq](https://github.com/ivan0124/MyHandler/wiki/agentactionreq) from `WiseSnail`, 
 
  `IoTGWHandlerV2` need to reassemble connectivity capability for `WiseAgent`.
 
