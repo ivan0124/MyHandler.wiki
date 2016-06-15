@@ -5,7 +5,7 @@
 
 For example, 
 
-we have below message from `WiseSnail` removing `{"susiCommData":{"infoSpec":`,
+we have below message from `WiseSnail`:
 ```json
 {"susiCommData":{"infoSpec":
 {
