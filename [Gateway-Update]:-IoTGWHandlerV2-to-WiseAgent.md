@@ -1,4 +1,4 @@
-* After receiving [[Connectivity Update]] capability message from `WiseSnail`,
+* After receiving [[Gateway Update]] capability message from `WiseSnail`,
 
 `IoTGWHandlerV2` remove `{"susiCommData":{"data":`, then pass this message to `WiseAgent
 `
