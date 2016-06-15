@@ -41,6 +41,7 @@ we have below message from `WiseSnail`:
 ```
 
 we will save virtual gateway and connectivity device ID to [[IoTGWHandlerV2 link list]]
+![result link](https://github.com/ivan0124/MyHandler/blob/master/image/handler_20160615_1.png)
 
 
 * Noet: copy above JSON format to [JSON viewer](http://jsonviewer.stack.hu/) for checking JSON format
