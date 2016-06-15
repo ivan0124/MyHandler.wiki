@@ -1,4 +1,4 @@
-Connectivity `/cagent/admin/+/agentactionreq` MQTT message example from `WiseSnail`:
+Connectivity `/cagent/admin/<devID>/agentactionreq` MQTT message example from `WiseSnail`:
 ```json
 {"susiCommData":{"infoSpec":
 {
