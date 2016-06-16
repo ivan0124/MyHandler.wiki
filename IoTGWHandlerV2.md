@@ -12,6 +12,6 @@ Functionality | MQTT broker topic
 [[SensorHub Disconnect]] | /cagent/admin/\<devID\>/willmessage
 [[Get Connectivity data]] | [/cagent/admin/\<devID\>/agentcallbackreq](https://github.com/ivan0124/MyHandler/wiki/Get_connectivity_data_agentcallbackreq) [/cagent/admin/\<devID\>/agentactionreq](https://github.com/ivan0124/MyHandler/wiki/Get_connectivity_data_agentactionreq)
 [[Get SensorHub data]] | [/cagent/admin/\<devID\>/agentcallbackreq](https://github.com/ivan0124/MyHandler/wiki/Get-SensorHub-data_agentcallbackreq) [/cagent/admin/\<devID\>/agentactionreq](https://github.com/ivan0124/MyHandler/wiki/Get-SensorHub-data_agentactionreq)
-[[Set SensorHub data]] | [/cagent/admin/\<devID\>/agentcallbackreq]
+[[Set SensorHub data]] | [/cagent/admin/\<devID\>/agentcallbackreq](https://github.com/ivan0124/MyHandler/wiki/Set_SensorHub_data_agentcallbackreq) [/cagent/admin/\<devID\>/agentactionreq](https://github.com/ivan0124/MyHandler/wiki/Set_SensorHub_data_agentactionreq)
 
 [[Set_SensorHub_data_agentcallbackreq]] [[Set_SensorHub_data_agentactionreq]]
