@@ -1,5 +1,5 @@
 * Step1: check if the `handlrName` is `SenHub`
-* Step2: `IoTGWHandlerV2` publish `WiseAgent`'s topic message [/cagent/admin/\<devID\>/agentcallbackreq](https://github.com/ivan0124/MyHandler/wiki/Get-SensorHub-data_agentcallbackreq) to `WiseSnail` get data value.
+* Step2: `IoTGWHandlerV2` publish `WiseAgent`'s topic message [/cagent/admin/\<devID\>/agentcallbackreq](https://github.com/ivan0124/MyHandler/wiki/Get-SensorHub-data_agentcallbackreq) to `WiseSnail` to get data value.
 
 * Step3: After receiving [/cagent/admin/\<devID\>/agentactionreq](https://github.com/ivan0124/MyHandler/wiki/Get-SensorHub-data_agentactionreq), send `command` and `content` to `WiseAgent`.
 
