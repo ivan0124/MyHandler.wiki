@@ -3,15 +3,13 @@
 {"susiCommData":
 {
 "commCmd":524,
-"handlerName":"SenHub",
-"sessionID":"2746E3B65BAB115338B9668CDC5C35C4",
+"handlerName":"IoTGW",
+"sessionID":"8EEC3C33614400A6FFAC4105D8345B9A",
 "sensorInfoList":
     {"e":[
-	         {
-			  "n":"/Info/sw",
-			  "sv":"1.0.00",
-			  "StatusCode":200
-			 }
+	         {"n":"/Info/Health",
+			  "v":100.000000,
+			  "StatusCode":200}
 		 ]
 	}
 }
