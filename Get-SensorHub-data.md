@@ -13,7 +13,7 @@ Step2: check topic message if the `handlrName` is `SenHub`
 
 Step3: `IoTGWHandlerV2` pass `WiseAgetn`'s topic message to `WiseSnail` without any change.
 
-Step4: `IoTGWHandlerV2` receive below message from `WiseSnail`, 
+Step4: `IoTGWHandlerV2` receive feedback message from `WiseSnail`, 
 
 then repack `command` and `content` to `WiseAgent`
 
