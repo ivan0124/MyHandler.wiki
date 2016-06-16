@@ -4,6 +4,6 @@
 
 * After receiving [/cagent/admin/\<devID\>/agentactionreq](https://github.com/ivan0124/MyHandler/wiki/SensorHub-Capability-Register_agentactionreq) from `WiseSnail`, 
 
- `IoTGWHandlerV2` need to repack connectivity capability for `WiseAgent`.
+ `IoTGWHandlerV2` need to repack sensor hub capability for `WiseAgent`.
 
- Please check [[ [Gateway Register]: IoTGWHandlerV2 to WiseAgent]] for detail.
+ Please check [[ [SendorHub Capability Register]: IoTGWHandlerV2 to WiseAgent]] for detail.
