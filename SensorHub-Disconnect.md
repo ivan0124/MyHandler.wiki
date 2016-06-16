@@ -14,6 +14,8 @@ send this node's all `sensor hub device ID` to WiseAgent (RMM).
 
 ### Case 2: Sensor hub device ID
 
+For example:
+
 * Step1: when receive `/cagent/admin/0017000E40000000/willmessage` topic, 
 
 use `0017000E40000000` to compare all `virtualGatewayDevID` in [[Linked-list]].
