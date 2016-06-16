@@ -5,15 +5,17 @@
 
 For example:
 
-Step1: check if the `handlrName` is `SenHub`
+Step1: receive topic `/cagent/admin/0017000E40000000/agentcallbackreq` from `WiseAgent`
+
+Step2: check topic message if the `handlrName` is `SenHub`
 
 ![result link](https://github.com/ivan0124/MyHandler/blob/master/image/20160616_pic_8.png)
 
-Step2: `IoTGWHandlerV2` get message from `WiseAgent`, 
+Step3: `IoTGWHandlerV2` get message from `WiseAgent`, 
 
 then just pass message to `WiseSnail` without any change.
 
-Step3: `IoTGWHandlerV2` receive below message from `WiseSnail`, 
+Step4: `IoTGWHandlerV2` receive below message from `WiseSnail`, 
 
 then repack `command` and `content` to `WiseAgent`
 
