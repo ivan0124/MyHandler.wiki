@@ -32,4 +32,6 @@ SensorHub `/cagent/admin/<devID>/deviceinfo` MQTT message example from `WiseSnai
 "sendTS":160081031
 }}
 ```
+* Noet: copy above JSON format to [JSON viewer](http://jsonviewer.stack.hu/) for checking JSON format
+
 check [[Advantech IoT Sensor Format]] for data format detail 
