@@ -1,3 +1,3 @@
 * Step1: `IoTGWHandlerV2` send MQTT message [/cagent/admin/\<devID\>/agentcallbackreq](https://github.com/ivan0124/MyHandler/wiki/Get-SensorHub-data_agentcallbackreq) to `WiseSnail` get data value.
 
-* Step2: 
+* Step2: After receiving [/cagent/admin/\<devID\>/agentactionreq](https://github.com/ivan0124/MyHandler/wiki/Get-SensorHub-data_agentactionreq)
