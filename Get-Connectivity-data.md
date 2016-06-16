@@ -13,7 +13,7 @@ Step2: check topic message if the `handlerName` is `IoTGW`
 
 ![result link](https://github.com/ivan0124/MyHandler/blob/master/image/20160616_pic_9.png)
 
-Step3: using `connectivity device ID` to search Linked-list and find out 'virtual gateway device ID'.
+Step3: using `connectivity device ID` to search Linked-list and find out `virtual gateway device ID`.
 
 ![result link](https://github.com/ivan0124/MyHandler/blob/master/image/20160616_pic_10.png)
 
