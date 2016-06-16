@@ -1,13 +1,16 @@
 * After receiving [[Gateway Update]] capability message from `WiseSnail`,
 
-`IoTGWHandlerV2` will update [[Linked-list]] node and repack message, 
+`IoTGWHandlerV2` will update [[Linked-list]] node and repack Linked-list as a message, 
 
 then pass this message to `WiseAgent
 `
 
 For example, 
 
-we have below message from `WiseSnail` removing `{"susiCommData":{"data":`,
+IoTGWHandlerV2 has below message from `WiseSnail`.
+
+It use `connectivity device ID` to get node then update the `SenHubList` and `Neighbor` data
+
 ```json
 {"susiCommData":{"data":
 {
