@@ -10,6 +10,6 @@ Function | MQTT broker topic
 [[SensorHub Capability Register]] | [/cagent/admin/\<devID\>/agentactionreq](https://github.com/ivan0124/MyHandler/wiki/SensorHub-Capability-Register_agentactionreq)
 [[SensorHub Update]] | [/cagent/admin/\<devID\>/deviceinfo](https://github.com/ivan0124/MyHandler/wiki/sensorhub_deviceinfo)
 [[SensorHub Disconnect]] | /cagent/admin/\<devID\>/willmessage
-[[Get SensorHub data]] | [/cagent/admin/\<devID\>/agentcallbackreq]
+[[Get SensorHub data]] | [/cagent/admin/\<devID\>/agentcallbackreq] /cagent/admin/0017000E40000000/agentactionreq
 [[Set SensorHub data]] | [/cagent/admin/\<devID\>/agentcallbackreq]
 
