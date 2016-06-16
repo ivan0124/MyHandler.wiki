@@ -8,32 +8,34 @@ For example,
 we have below message from `WiseSnail` removing `{"susiCommData":{"data":`,
 ```json
 {"susiCommData":{"data":
-    {"IoTGW":
-        {"Ethernet":
-            {"Ethernet0":
-                {"Info":
-                    {"e":[
-                         {"n":"SenHubList","sv":"0007080027549737"},
-                         {"n":"Neighbor","sv":""},
-                         {"n":"Health","v":100},
-                         {"n":"Name","sv":"Ethernet0","asm":"r"},
-                         {"n":"sw","sv":"1.2.1.12"},
-                         {"n":"reset","bv":0}],
-                     "bn":"Info"
-                    },
-                 "bn":"0007080027549737",
-                 "ver":1
-                },
-             "bn":"Ethernet"
-            },
-         "ver":1
-        }
-    },
-    "commCmd":2055,
-    "requestID":2001,
-    "agentID":"0000080027549737",
-    "handlerName":"general",
-    "sendTS":160081021
+{
+"IoTGW":
+    {"WSN":
+	   {"WSN0":
+	       {"Info":
+		       {"e":[
+			            {"n":"SenHubList","sv":"0017000E40000000,0017000E40000001"},
+						{"n":"Neighbor","sv":"0017000E40000000,0017000E40000001"},
+						{"n":"Name","sv":"WSN0"},
+						{"n":"Health","v":"100.000000"},
+						{"n":"sw","sv":"1.2.1.12"},
+						{"n":"reset","bv":"0"}
+					],
+				"bn":"Info"
+			   },
+			"bn":"0007000E40ABCDEF",
+			"ver":1
+		   },
+		"bn":"WSN"
+	   },
+	 "ver":1
+    }
+},
+"commCmd":2055,
+"requestID":2001,
+"agentID":"0000000E40ABCDEF",
+"handlerName":"general",
+"sendTS":160081025
 }}
 ```
 
