@@ -7,13 +7,13 @@
 
 For example:
 
-Step1: receive topic `/cagent/admin/0000080027549749/agentcallbackreq` from `WiseAgent`
+Step1: `IoTGWHandlerV2` receive topic `/cagent/admin/0000080027549749/agentcallbackreq` from `WiseAgent`
 
-Step2: check topic message if the `handlerName` is `IoTGW`
+Step2: `IoTGWHandlerV2` check topic message if the `handlerName` is `IoTGW`
 
 ![result link](https://github.com/ivan0124/MyHandler/blob/master/image/20160616_pic_9.png)
 
-Step3: using `connectivity device ID` to search Linked-list and find out `virtual gateway device ID`.
+Step3: `IoTGWHandlerV2` using `connectivity device ID` to search Linked-list and find out `virtual gateway device ID`.
 
 ![result link](https://github.com/ivan0124/MyHandler/blob/master/image/20160616_pic_10.png)
 
