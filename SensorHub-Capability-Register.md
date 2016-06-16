@@ -2,7 +2,7 @@
 
 * If JSON message has `[susiCommData][infoSpec][IoTGW]` structure, we know it is `Gateway Register` message
 
-* After receiving [/cagent/admin/\<devID\>/agentactionreq](https://github.com/ivan0124/MyHandler/wiki/agentactionreq) from `WiseSnail`, 
+* After receiving [/cagent/admin/\<devID\>/agentactionreq](https://github.com/ivan0124/MyHandler/wiki/SensorHub-Capability-Register_agentactionreq) from `WiseSnail`, 
 
  `IoTGWHandlerV2` need to repack connectivity capability for `WiseAgent`.
 
