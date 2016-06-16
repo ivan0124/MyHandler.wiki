@@ -1,0 +1,1 @@
+* `IoTGWHandlerV2` send MQTT message [/cagent/admin/<devID>/agentcallbackreq] to get data value.
