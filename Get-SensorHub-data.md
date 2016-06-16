@@ -4,7 +4,11 @@
 
 For example:
 
-`IoTGWHandlerV2` receive below message from `WiseSnail`, 
+Step1: 
+
+![result link](https://github.com/ivan0124/MyHandler/blob/master/image/20160616_pic_6.png)
+
+Step2: `IoTGWHandlerV2` receive below message from `WiseSnail`, 
 
 then repack `command` and `content` to `WiseAgent`
 
