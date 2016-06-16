@@ -3,4 +3,9 @@
 * Step2: After receiving [/cagent/admin/\<devID\>/agentactionreq](https://github.com/ivan0124/MyHandler/wiki/Get-SensorHub-data_agentactionreq), send `command` and `content` to `WiseAgent`.
 
 For example:
+
+`IoTGWHandlerV2` receive below message from `WiseSnail`, 
+
+then repack `command` and `content` to `WiseAgent`
+
 ![result link](https://github.com/ivan0124/MyHandler/blob/master/image/20160616_pic_6.png)
