@@ -2,7 +2,7 @@
 
 * If JSON message has `[susiCommData][data][SenHub]` structure, we know it is `SensorHub Update` message
 
-* After receiving [/cagent/admin/+/deviceinfo](https://github.com/ivan0124/MyHandler/wiki/sensorhub_deviceinfo) from `WiseSnail`, 
+* After receiving [/cagent/admin/\<devID\>/deviceinfo](https://github.com/ivan0124/MyHandler/wiki/sensorhub_deviceinfo) from `WiseSnail`, 
 
  `IoTGWHandlerV2` need to reassemble connectivity capability for `WiseAgent`.
 
