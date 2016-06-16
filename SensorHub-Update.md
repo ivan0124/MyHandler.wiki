@@ -1,6 +1,6 @@
 ![result link](https://github.com/ivan0124/MyHandler/blob/master/image/connectivity_update_flow_20160531_1.png)
 
-* check the connectivity capability topic example: [/cagent/admin/+/deviceinfo](https://github.com/ivan0124/MyHandler/wiki/sensorhub_deviceinfo)
+* If JSON message has `[susiCommData][data][SenHub]` structure, we know it is `SensorHub Update` message
 
 * After receiving [/cagent/admin/+/deviceinfo](https://github.com/ivan0124/MyHandler/wiki/sensorhub_deviceinfo) from `WiseSnail`, 
 
