@@ -2,14 +2,13 @@
 ```json
 {"susiCommData":
 {
-"commCmd":524,
+"commCmd":526,
 "handlerName":"SenHub",
-"sessionID":"2746E3B65BAB115338B9668CDC5C35C4",
+"sessionID":"4DDF0B6DE2773176095F55E8C930507A",
 "sensorInfoList":
     {"e":[
-	         {
-			  "n":"/Info/sw",
-			  "sv":"1.0.00",
+	         {"n":"/Info/Name",
+			  "sv":"Success",
 			  "StatusCode":200
 			 }
 		 ]
