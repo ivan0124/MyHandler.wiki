@@ -13,7 +13,8 @@
 "agentID":"",
 "handlerName":"SenHub",
 "sendTS":1466057267
-}}
+}
+}
 ```
 * Noet: copy above JSON format to [JSON viewer](http://jsonviewer.stack.hu/) for checking JSON format
 
