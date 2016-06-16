@@ -6,4 +6,4 @@
 
  `IoTGWHandlerV2` need to repack connectivity capability for `WiseAgent`.
 
- Please check [[ [Gateway Register]: IoTGWHandlerV2 to WiseAgent]] for detail.
+ Please check [[ [Gateway Capability Register]: IoTGWHandlerV2 to WiseAgent]] for detail.
