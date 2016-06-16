@@ -11,6 +11,7 @@ IoTGWHandlerV2 has below message from `WiseSnail`.
 
 It use `connectivity device ID` to get Linked-list node then update the `SenHubList` and `Neighbor` data
 
+![result link](https://github.com/ivan0124/MyHandler/blob/master/image/20160616_pic_1.png)
 ```json
 {"susiCommData":{"data":
 {
