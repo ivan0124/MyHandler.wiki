@@ -4,7 +4,9 @@
 
 For example:
 
-Step1: 
+Step1: `IoTGWHandlerV2` get message from `WiseAgent`, 
+
+then just pass message to `WiseSnail` without any change.
 
 ![result link](https://github.com/ivan0124/MyHandler/blob/master/image/20160616_pic_7.png)
 
