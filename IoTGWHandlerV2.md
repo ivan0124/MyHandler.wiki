@@ -13,3 +13,6 @@ Functionality | MQTT broker topic
 [[Get Connectivity data]] | [/cagent/admin/\<devID\>/agentcallbackreq](https://github.com/ivan0124/MyHandler/wiki/Get-SensorHub-data_agentcallbackreq) [/cagent/admin/\<devID\>/agentactionreq](https://github.com/ivan0124/MyHandler/wiki/Get-SensorHub-data_agentactionreq)
 [[Get SensorHub data]] | [/cagent/admin/\<devID\>/agentcallbackreq](https://github.com/ivan0124/MyHandler/wiki/Get-SensorHub-data_agentcallbackreq) [/cagent/admin/\<devID\>/agentactionreq](https://github.com/ivan0124/MyHandler/wiki/Get-SensorHub-data_agentactionreq)
 [[Set SensorHub data]] | [/cagent/admin/\<devID\>/agentcallbackreq]
+
+[[Get_connectivity_data_agentcallbackreq]]
+[[Get_connectivity_data_agentactionreq]]
