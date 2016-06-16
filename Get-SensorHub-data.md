@@ -6,7 +6,7 @@ For example:
 
 Step1: 
 
-![result link](https://github.com/ivan0124/MyHandler/blob/master/image/20160616_pic_6.png)
+![result link](https://github.com/ivan0124/MyHandler/blob/master/image/20160616_pic_7.png)
 
 Step2: `IoTGWHandlerV2` receive below message from `WiseSnail`, 
 
