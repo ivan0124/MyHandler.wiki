@@ -2,7 +2,7 @@
 
 * If JSON message has `[susiCommData][type]` structure and its' type is `SenHub`, we know it is `SensorHub Register` message
 
-* After receiving [/cagent/admin/+/agentinfoack](https://github.com/ivan0124/MyHandler/wiki/agentinfoack) from `WiseSnail`, 
+* After receiving [/cagent/admin/\<devID\>/agentinfoack](https://github.com/ivan0124/MyHandler/wiki/agentinfoack) from `WiseSnail`, 
 
  `IoTGWHandlerV2` need to repack sensor hub for `WiseAgent`.
 
