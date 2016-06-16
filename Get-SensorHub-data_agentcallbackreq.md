@@ -1,4 +1,4 @@
-`/cagent/admin/<devID>/agentactionreq` MQTT message example tp `WiseSnail`:
+`/cagent/admin/<devID>/agentcallbackreq` MQTT message example tp `WiseSnail`:
 ```json
 {"susiCommData":{"infoSpec":
 {
