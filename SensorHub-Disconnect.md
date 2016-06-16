@@ -6,6 +6,6 @@ For example:
 
 use `0000000E40ABCDEF` to compare all `virtualGatewayDevID` in [[Linked-list]].
 
-* Step2:when find Linked-list node, send th 
+* Step2:when find Linked-list node, send this node's all `sensor hub device ID` to WiseAgent.
 
 ### Case 2: Sensor hub devID
