@@ -2,7 +2,9 @@
 
 `IoTGWHandlerV2` will save `virtual gateway device ID`, `connectivity device ID` and 
 
-`connectivity info` to [[Linked-list]] node
+`connectivity info` to [[Linked-list]] node.
+
+Then repace Linked-list node as a message and pass to `WiseAgent`
 
 For example,
  
