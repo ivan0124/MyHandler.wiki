@@ -1,7 +1,6 @@
 * After receiving [[SensorHub Register]] capability message from `WiseSnail`,
 
-`IoTGWHandlerV2` remove `{"susiCommData":`, then pass this message to `WiseAgent
-`
+`IoTGWHandlerV2` will pass `devID`, `hostname`, `sn`, `mac`, `version`, `type`, `product` to `WiseAgent
 
 For example, 
 
