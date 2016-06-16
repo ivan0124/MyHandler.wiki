@@ -11,7 +11,7 @@ Step1: receive topic `/cagent/admin/0000080027549749/agentcallbackreq` from `Wis
 
 Step2: check topic message if the `handlerName` is `IoTGW`
 
-![result link](https://github.com/ivan0124/MyHandler/blob/master/image/20160616_pic_8.png)
+![result link](https://github.com/ivan0124/MyHandler/blob/master/image/20160616_pic_9.png)
 
 Step3: `IoTGWHandlerV2` pass `WiseAgetn`'s topic message to `WiseSnail` without any change.
 
