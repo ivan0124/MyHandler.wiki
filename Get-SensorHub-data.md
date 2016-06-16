@@ -11,9 +11,7 @@ Step2: check topic message if the `handlrName` is `SenHub`
 
 ![result link](https://github.com/ivan0124/MyHandler/blob/master/image/20160616_pic_8.png)
 
-Step3: `IoTGWHandlerV2` get message from `WiseAgent`, 
-
-then just pass message to `WiseSnail` without any change.
+Step3: `IoTGWHandlerV2` pass `WiseAgetn`'s topic message to `WiseSnail` without any change.
 
 Step4: `IoTGWHandlerV2` receive below message from `WiseSnail`, 
 
