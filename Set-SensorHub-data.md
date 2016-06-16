@@ -9,7 +9,7 @@ Step1: `IoTGWHandlerV2` receive topic `/cagent/admin/0017000E40000000/agentcallb
 
 Step2: `IoTGWHandlerV2` check topic message if the `handlrName` is `SenHub`
 
-![result link](https://github.com/ivan0124/MyHandler/blob/master/image/20160616_pic_8.png)
+![result link](https://github.com/ivan0124/MyHandler/blob/master/image/20160616_pic_11.png)
 
 Step3: `IoTGWHandlerV2` pass `WiseAgetn`'s topic message to `WiseSnail` without any change.
 
