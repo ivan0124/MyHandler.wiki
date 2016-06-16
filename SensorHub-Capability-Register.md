@@ -1,6 +1,6 @@
 ![result link](https://github.com/ivan0124/MyHandler/blob/master/image/register_connectivity_capability_20160528.png)
 
-* If JSON message has `[susiCommData][infoSpec][IoTGW]` structure, we know it is `Gateway Register` message
+* If JSON message has `[susiCommData][infoSpec][SenHub]` structure, we know it is `Gateway Register` message
 
 * After receiving [/cagent/admin/\<devID\>/agentactionreq](https://github.com/ivan0124/MyHandler/wiki/SensorHub-Capability-Register_agentactionreq) from `WiseSnail`, 
 
