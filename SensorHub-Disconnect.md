@@ -1,4 +1,4 @@
-### Case 1: Virtual gateway devID
+### Case 1: Virtual gateway device ID
 
 For example:
 
@@ -12,7 +12,7 @@ send this node's all `sensor hub device ID` to WiseAgent (RMM).
 
 * Step3: delete this `Linked-list node`, then repack Linked-list and update to `WiseAgent`(RMM) 
 
-### Case 2: Sensor hub devID
+### Case 2: Sensor hub device ID
 
 * Step1: when receive `/cagent/admin/0017000E40000000/willmessage` topic, 
 
