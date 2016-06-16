@@ -25,11 +25,7 @@
 					 {"n":"Neighbor","sv":"","asm":"r"},
 					 {"n":"Health","v":"100.000000","asm":"r"}],
 			 "bn":"Net"
-			},
-		 "Action":
-		    {"e":[],
-			 "bn":"Action"
-			},"ver":1
+			}
 		}
 	},
 "commCmd":2052,
