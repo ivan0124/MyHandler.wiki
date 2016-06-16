@@ -7,8 +7,11 @@ Function | MQTT broker topic
 [[Gateway Register]] | [/cagent/admin/\<devID\>/agentactionreq](https://github.com/ivan0124/MyHandler/wiki/agentactionreq)
 [[Gateway Update]] | [/cagent/admin/\<devID\>/deviceinfo](https://github.com/ivan0124/MyHandler/wiki/deviceinfo)
 [[SensorHub Register]] | [/cagent/admin/\<devID\>/agentinfoack](https://github.com/ivan0124/MyHandler/wiki/agentinfoack)
+[[SensorHub Capability Register]] | [/cagent/admin/\<devID\>/agentactionreq](https://github.com/ivan0124/MyHandler/wiki/agentactionreq)
 [[SensorHub Update]] | [/cagent/admin/\<devID\>/deviceinfo](https://github.com/ivan0124/MyHandler/wiki/sensorhub_deviceinfo)
 [[SensorHub Disconnect]] | [/cagent/admin/\<devID\>/willmessage]
 [[Get SensorHub data]] | [/cagent/admin/\<devID\>/agentcallbackreq]
 [[Set SensorHub data]] | [/cagent/admin/\<devID\>/agentcallbackreq]
+
+[[SensorHub Capability Register_agentactionreq]]
 
