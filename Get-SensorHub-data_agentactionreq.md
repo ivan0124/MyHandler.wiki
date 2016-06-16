@@ -1,35 +1,21 @@
 `/cagent/admin/<devID>/agentactionreq` MQTT message example from `WiseSnail`:
 ```json
-{"susiCommData":{"infoSpec":
+{"susiCommData":
 {
-"IoTGW":
-    {"WSN":
-        {"WSN0":
-            {"Info":
-                {"e":[
-                         {"n":"SenHubList","sv":"","asm":"r"},
-                         {"n":"Neighbor","sv":"","asm":"r"},
-                         {"n":"Name","sv":"WSN0","asm":"r"},
-                         {"n":"Health","v":"100.000000","asm":"r"},
-                         {"n":"sw","sv":"1.2.1.12","asm":"r"},
-						 {"n":"reset","bv":"0","asm":"rw"}
-				     ],
-				 "bn":"Info"},
-			 "bn":"0007000E40ABCDEF",
-			 "ver":1
-			},
-		 "bn":"WSN",
-		 "ver":1
-		},
-	 "ver":1
+"commCmd":524,
+"handlerName":"SenHub",
+"sessionID":"2746E3B65BAB115338B9668CDC5C35C4",
+"sensorInfoList":
+    {"e":[
+	         {
+			  "n":"/Info/sw",
+			  "sv":"1.0.00",
+			  "StatusCode":200
+			 }
+		 ]
 	}
-},
-"commCmd":2052,
-"requestID":2001,
-"agentID":"0000000E40ABCDEF",
-"handlerName":"general",
-"sendTS":160081020
-}}
+}
+}
 ```
 * Noet: copy above JSON format to [JSON viewer](http://jsonviewer.stack.hu/) for checking JSON format
 
