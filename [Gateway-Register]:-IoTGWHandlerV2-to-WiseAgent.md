@@ -4,7 +4,7 @@
 
 `connectivity info` to [[Linked-list]] node.
 
-Then repace Linked-list node as a message and pass to `WiseAgent`
+Then repack Linked-list node as a message and pass to `WiseAgent`
 
 For example,
  
