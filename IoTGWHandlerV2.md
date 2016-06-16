@@ -14,3 +14,4 @@ Function | MQTT broker topic
 [[Set SensorHub data]] | [/cagent/admin/\<devID\>/agentcallbackreq]
 
 [[Get SensorHub data_agentcallbackreq]]
+[[Get SensorHub data_agentactionreq]]
