@@ -9,7 +9,7 @@ Then repack Linked-list node as a message and pass to `WiseAgent`
 For example,
  
 we will save virtual gateway and connectivity device ID to IoTGWHandlerV2 [[Linked-list]].
-and repack Linked-list like below red rectangle JSON format to RMM.
+and repack Linked-list like below red rectangle JSON format to WiseAgent.
 ![result link](https://github.com/ivan0124/MyHandler/blob/master/image/handler_20160615_1.png)
 
 
