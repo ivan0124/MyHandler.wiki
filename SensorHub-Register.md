@@ -4,6 +4,6 @@
 
 * After receiving [/cagent/admin/+/agentinfoack](https://github.com/ivan0124/MyHandler/wiki/agentinfoack) from `WiseSnail`, 
 
- `IoTGWHandlerV2` need to reassemble connectivity capability for `WiseAgent`.
+ `IoTGWHandlerV2` need to repack sensor hub for `WiseAgent`.
 
  Please check [[ [SensorHub Register]: IoTGWHandlerV2 to WiseAgent]] for detail.
