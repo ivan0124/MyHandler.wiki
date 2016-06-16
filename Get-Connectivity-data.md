@@ -15,11 +15,11 @@ Step2: `IoTGWHandlerV2` check topic message if the `handlerName` is `IoTGW`
 
 Step3: `IoTGWHandlerV2` using `connectivity device ID` to search [[Linked-list]] and find out `virtual gateway device ID`.
 
-Then replace `devID` in topic. (ex: `/cagent/admin/0000000E40ABCDEF/agentcallbackreq`)
+Then replace `devID` in topic and publish to `WiseSnail`. (ex: `/cagent/admin/0000000E40ABCDEF/agentcallbackreq`)
 
 ![result link](https://github.com/ivan0124/MyHandler/blob/master/image/20160616_pic_10.png)
 
-Step4: `IoTGWHandlerV2` receive feedback topic message `/cagent/admin/0017000E40000000/agentcallbackreq` from `WiseSnail`, 
+Step4: `IoTGWHandlerV2` receive feedback topic message `/cagent/admin/0000000E40ABCDEF/agentactionreq` from `WiseSnail`, 
 
 then repack `command` and `content` to `WiseAgent`
 
