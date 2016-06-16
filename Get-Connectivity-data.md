@@ -1,7 +1,7 @@
 * Step1: `IoTGWHandlerV2` check if the `handlerName` is `IoTGW`
 * Step2: `IoTGWHandlerV2` change topic `devID` to `virtual gateway device ID` by search [[Linked-list]].
 
- then publish `WiseAgent`'s topic message [/cagent/admin/\<devID\>/agentcallbackreq](https://github.com/ivan0124/MyHandler/wiki/Get_connectivity_data_agentcallbackreq) to `WiseSnail` to get data value.
+* Step3: replace topic `devID` with `virtual gateway device ID`, then publish `WiseAgent`'s topic message [/cagent/admin/\<devID\>/agentcallbackreq](https://github.com/ivan0124/MyHandler/wiki/Get_connectivity_data_agentcallbackreq) to `WiseSnail` to get data value.
 
 * Step3: After receiving [/cagent/admin/\<devID\>/agentactionreq](https://github.com/ivan0124/MyHandler/wiki/Get_connectivity_data_agentactionreq), send `command` and `content` to `WiseAgent`.
 
