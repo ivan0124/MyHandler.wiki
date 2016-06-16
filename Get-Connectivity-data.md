@@ -19,8 +19,8 @@ Then replace `devID` in topic and publish to `WiseSnail`. (ex: `/cagent/admin/00
 
 ![result link](https://github.com/ivan0124/MyHandler/blob/master/image/20160616_pic_10.png)
 
-Step4: `IoTGWHandlerV2` receive feedback topic message `/cagent/admin/0000000E40ABCDEF/agentactionreq` from `WiseSnail`, 
+Step4: `IoTGWHandlerV2` receive feedback topic message from `WiseSnail` (ex: `/cagent/admin/0000000E40ABCDEF/agentactionreq`).
 
-then repack `command` and `content` to `WiseAgent`
+Then repack `command` and `content` to `WiseAgent`
 
 ![result link](https://github.com/ivan0124/MyHandler/blob/master/image/20160616_pic_6.png)
