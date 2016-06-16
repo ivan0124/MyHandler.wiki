@@ -16,4 +16,8 @@ send this node's all `sensor hub device ID` to WiseAgent (RMM).
 
 * Step1: when receive `/cagent/admin/0017000E40000000/willmessage` topic, 
 
-use `0000000E40ABCDEF` to compare all `virtualGatewayDevID` in [[Linked-list]].
+use `0017000E40000000` to compare all `virtualGatewayDevID` in [[Linked-list]].
+
+* Step2: when not found `Linked-list node`, so we know it is not virtual gateway device ID
+
+* Step3: send `sensor hub device ID`(0017000E40000000) to WiseAgent (RMM) to disconnect sensor hub.
