@@ -1,3 +1,5 @@
+`/cagent/admin/<devID>/agentactionreq` MQTT message example from `WiseSnail`:
+
 ```json
 {"susiCommData":
 {
