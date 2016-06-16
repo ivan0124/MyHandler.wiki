@@ -6,8 +6,8 @@ For example:
 
 use `0000000E40ABCDEF` to compare all `virtualGatewayDevID` in [[Linked-list]].
 
-* Step2: when find Linked-list node, send this node's all `sensor hub device ID` to WiseAgent (RMM).
+* Step2: when find `Linked-list node`, send this node's all `sensor hub device ID` to WiseAgent (RMM).
 
-* Step3: delete this Linked-list node, then repack Linked-list and update to `WiseAgent`(RMM) 
+* Step3: delete this `Linked-list node`, then repack Linked-list and update to `WiseAgent`(RMM) 
 
 ### Case 2: Sensor hub devID
