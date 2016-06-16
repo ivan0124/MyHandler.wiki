@@ -9,7 +9,7 @@ For example,
 
 IoTGWHandlerV2 has below message from `WiseSnail`.
 
-It use `connectivity device ID` to get node then update the `SenHubList` and `Neighbor` data
+It use `connectivity device ID` to get Linked-list node then update the `SenHubList` and `Neighbor` data
 
 ```json
 {"susiCommData":{"data":
