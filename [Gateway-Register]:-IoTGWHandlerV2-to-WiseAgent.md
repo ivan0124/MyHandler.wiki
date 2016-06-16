@@ -1,6 +1,6 @@
 * After receiving [[Gateway register]] capability message from `WiseSnail`,
 
-`IoTGWHandlerV2` will save `virtual gateway device ID`, `connectivity device ID` and 
+`IoTGWHandlerV2` will save `connectivity type`, `connectivity Info`, `virtual gateway device ID`, `connectivity device ID` and 
 
 `connectivity info` to [[Linked-list]] node.
 
