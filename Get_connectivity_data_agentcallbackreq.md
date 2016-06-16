@@ -2,17 +2,17 @@
 ```json
 {"susiCommData":
 {
-"sessionID":"2746E3B65BAB115338B9668CDC5C35C4",
+"sessionID":"8EEC3C33614400A6FFAC4105D8345B9A",
 "sensorIDList":
     {"e":[
-	         {"n":"SenHub/Info/sw"}
+	         {"n":"IoTGW/WSN/0007000E40ABCDEF/Info/Health"}
 		 ]
 	},
 "commCmd":523,
 "requestID":0,
 "agentID":"",
-"handlerName":"SenHub",
-"sendTS":1466057267
+"handlerName":"IoTGW",
+"sendTS":1466065938
 }
 }
 ```
