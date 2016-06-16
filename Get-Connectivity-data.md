@@ -7,9 +7,9 @@
 
 For example:
 
-Step1: receive topic `/cagent/admin/0017000E40000000/agentcallbackreq` from `WiseAgent`
+Step1: receive topic `/cagent/admin/0000080027549749/agentcallbackreq` from `WiseAgent`
 
-Step2: check topic message if the `handlrName` is `SenHub`
+Step2: check topic message if the `handlrName` is `IoTGW`
 
 ![result link](https://github.com/ivan0124/MyHandler/blob/master/image/20160616_pic_8.png)
 
