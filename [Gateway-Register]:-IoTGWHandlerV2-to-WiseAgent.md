@@ -1,7 +1,8 @@
 * After receiving [[Gateway register]] capability message from `WiseSnail`,
 
-`IoTGWHandlerV2` remove `{"susiCommData":{"infoSpec":`, then pass this message to `WiseAgent
-`
+`IoTGWHandlerV2` will save `virtual gateway device ID`, `connectivity device ID` and 
+
+`connectivity info` to [[Linked-list]] node
 
 For example,
  
