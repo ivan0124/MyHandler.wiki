@@ -1,6 +1,8 @@
 * After receiving [[Gateway Update]] capability message from `WiseSnail`,
 
-`IoTGWHandlerV2` remove `{"susiCommData":{"data":`, then pass this message to `WiseAgent
+`IoTGWHandlerV2` will update [[Linked-list]] node and repack message, 
+
+then pass this message to `WiseAgent
 `
 
 For example, 
