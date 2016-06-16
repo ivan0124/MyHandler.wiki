@@ -5,11 +5,13 @@
 
 For example:
 
+Step1: check if the `handlrName` is `SenHub`
+
+![result link](https://github.com/ivan0124/MyHandler/blob/master/image/20160616_pic_8.png)
+
 Step2: `IoTGWHandlerV2` get message from `WiseAgent`, 
 
 then just pass message to `WiseSnail` without any change.
-
-![result link](https://github.com/ivan0124/MyHandler/blob/master/image/20160616_pic_7.png)
 
 Step3: `IoTGWHandlerV2` receive below message from `WiseSnail`, 
 
