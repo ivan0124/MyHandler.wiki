@@ -4,7 +4,7 @@
 
 Then repack `Linked-list` node as a message and pass to `WiseAgent`
 
-Below is a example message for reference:
+Below is a example message from WiseSnail for reference:
 ![result link](https://github.com/ivan0124/MyHandler/blob/master/image/20160616_pic_2.png)
 
 
