@@ -1,4 +1,4 @@
-SensorHub `/cagent/admin/+/deviceinfo` MQTT message example from `WiseSnail`:
+SensorHub `/cagent/admin/<devID>/deviceinfo` MQTT message example from `WiseSnail`:
 ```json
 {"susiCommData":{"data":
     {"SenHub":
