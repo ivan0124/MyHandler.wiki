@@ -12,38 +12,7 @@ IoTGWHandlerV2 has below message from `WiseSnail`.
 It use `connectivity device ID` to get Linked-list node then update the `SenHubList` and `Neighbor` data
 
 ![result link](https://github.com/ivan0124/MyHandler/blob/master/image/20160616_pic_1.png)
-```json
-{"susiCommData":{"data":
-{
-"IoTGW":
-    {"WSN":
-	   {"WSN0":
-	       {"Info":
-		       {"e":[
-			            {"n":"SenHubList","sv":"0017000E40000000,0017000E40000001"},
-						{"n":"Neighbor","sv":"0017000E40000000,0017000E40000001"},
-						{"n":"Name","sv":"WSN0"},
-						{"n":"Health","v":"100.000000"},
-						{"n":"sw","sv":"1.2.1.12"},
-						{"n":"reset","bv":"0"}
-					],
-				"bn":"Info"
-			   },
-			"bn":"0007000E40ABCDEF",
-			"ver":1
-		   },
-		"bn":"WSN"
-	   },
-	 "ver":1
-    }
-},
-"commCmd":2055,
-"requestID":2001,
-"agentID":"0000000E40ABCDEF",
-"handlerName":"general",
-"sendTS":160081025
-}}
-```
+
 
 * Noet: copy above JSON format to [JSON viewer](http://jsonviewer.stack.hu/) for checking JSON format
 
