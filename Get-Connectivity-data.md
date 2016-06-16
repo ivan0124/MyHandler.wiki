@@ -11,7 +11,7 @@ Step1: `IoTGWHandlerV2` receive topic `/cagent/admin/0000080027549749/agentcallb
 
 Step2: `IoTGWHandlerV2` check topic message if the `handlerName` is `IoTGW` `commCmd` is `523`
 
-![result link](https://github.com/ivan0124/MyHandler/blob/master/image/20160616_pic_9.png)
+![result link](https://github.com/ivan0124/MyHandler/blob/master/image/20160616_pic_14.png)
 
 Step3: `IoTGWHandlerV2` using `connectivity device ID` to search [[Linked-list]] and find out `virtual gateway device ID`.
 
