@@ -4,7 +4,7 @@
 
 Below is a example message from WiseSnail for reference:
 
-receive topic is `/cagent/admin/0017000E40000000/agentactionreq`, so devID is 0017000E40000000
+receive topic is `/cagent/admin/0017000E40000000/agentactionreq`, so `devID` is `0017000E40000000`
 
 ![result link](https://github.com/ivan0124/MyHandler/blob/master/image/20160616_pic_4.png)
 
