@@ -10,6 +10,5 @@ Invalid IPv4 address: None-IP base device
 
  `IoTGWHandlerV2` add [[Linked-list]] node and save virtual `gateway device ID` and device `IP/None-IP base type`  
 
- Please check [[ [Gateway Capability Register]: IoTGWHandlerV2 to WiseAgent]] for detail.
+ Please check [[ [Gateway OS Info]: IoTGWHandlerV2 add node and save value]] for detail.
 
-[[ [Gateway OS Info]: IoTGWHandlerV2 add node and save value]]
