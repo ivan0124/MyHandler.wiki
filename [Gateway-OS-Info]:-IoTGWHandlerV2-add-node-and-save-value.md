@@ -13,7 +13,7 @@ typedef enum {
         TYPE_GATEWAY,
 	    TYPE_CONNECTIVITY,
         TYPE_SENSOR_HUB
-} DEVICE_TYPE;
+} NODE_TYPE;
 </pre>
 
 Step2: because it's IP base, [[Linked-list]] `node.virtualGatewayOSInfo` = OS_IP_BASE
