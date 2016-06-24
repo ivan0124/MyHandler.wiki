@@ -16,6 +16,7 @@ typedef enum {
 } GATEWYA_OS_INFO;
 </pre>
 
+Step2: [[Linked-list]] `node.virtualGatewayDevID` = 
 
 * Noet: copy above JSON format to [JSON viewer](http://jsonviewer.stack.hu/) for checking JSON format
 
