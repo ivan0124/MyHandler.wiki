@@ -10,7 +10,7 @@ Invalid IPv4 address: None-IP base device
 
  `IoTGWHandlerV2` need to do follow things:
 
-step1: add [[Linked-list]] node and save virtual 'gateway device ID' and device 'IP/None-IP base type'  
+step1: add [[Linked-list]] node and save virtual `gateway device ID` and device `IP/None-IP base type`  
 step2:
 repack connectivity capability for `WiseAgent`.
 
