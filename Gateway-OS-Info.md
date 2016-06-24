@@ -6,7 +6,7 @@ Valid IPv4 address: IP base device
 Invalid IPv4 address: None-IP base device
 </pre>
 
-* After receiving [/cagent/admin/\<devID\>/agentactionreq](https://github.com/ivan0124/MyHandler/wiki/agentactionreq) from `WiseSnail`, 
+* After receiving [/cagent/admin/\<devID\>/agentactionreq](https://github.com/ivan0124/MyHandler/wiki/Gateway-OS-Info-agentactionreq) from `WiseSnail`, 
 
  `IoTGWHandlerV2` need to repack connectivity capability for `WiseAgent`.
 
