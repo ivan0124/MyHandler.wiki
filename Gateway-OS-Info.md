@@ -8,6 +8,10 @@ Invalid IPv4 address: None-IP base device
 
 * After receiving [/cagent/admin/\<devID\>/agentactionreq](https://github.com/ivan0124/MyHandler/wiki/Gateway-OS-Info-agentactionreq) from `WiseSnail`, 
 
- `IoTGWHandlerV2` need to repack connectivity capability for `WiseAgent`.
+ `IoTGWHandlerV2` need to do follow things:
+<pre>
+step1: add [[Linked-list]] node and save virtual 'gateway device ID' and device 'IP/None-IP base type'  
+</pre>
+repack connectivity capability for `WiseAgent`.
 
  Please check [[ [Gateway Capability Register]: IoTGWHandlerV2 to WiseAgent]] for detail.
