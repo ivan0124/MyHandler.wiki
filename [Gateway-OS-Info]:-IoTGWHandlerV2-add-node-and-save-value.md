@@ -7,7 +7,7 @@ Below is a example message from WiseSnail for reference:
 
 Step1: because it's IP base, [[Linked-list]] `node.virtualGatewayOSInfo` = OS_IP_BASE
 
-OS_IP_BASE is defined as below in [MqttHal.h] (https://github.com/ivan0124/MyHandler/blob/master/Yocto/IoTGWHandlerV2/MqttHal.h)
+`OS_IP_BASE` is defined as below in [MqttHal.h] (https://github.com/ivan0124/MyHandler/blob/master/Yocto/IoTGWHandlerV2/MqttHal.h)
 <pre>
 typedef enum {
         OS_TYPE_UNKNOWN = 0,
