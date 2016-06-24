@@ -11,7 +11,7 @@ Step1: add [[Linked-list]] node, `node.nodeType` = `TYPE_GATEWAY`
 typedef enum {
         DEVICE_TYPE_UNKNOWN = 0,
         TYPE_GATEWAY,
-	TYPE_CONNECTIVITY,
+	    TYPE_CONNECTIVITY,
         TYPE_SENSOR_HUB
 } DEVICE_TYPE;
 </pre>
