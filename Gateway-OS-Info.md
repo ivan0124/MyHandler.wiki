@@ -1,6 +1,10 @@
 ![result link](https://github.com/ivan0124/MyHandler/blob/master/image/register_connectivity_capability_20160528.png)
 
-* If JSON message has `[susiCommData][infoSpec][IoTGW]` structure, we know it is `Gateway Register` message
+* If JSON message has `[susiCommData][osInfo][IP]` structure, the value means:
+<pre>
+valid IPv4 address: IP base device
+invalid IPv4 address: None-IP base device
+</pre>
 
 * After receiving [/cagent/admin/\<devID\>/agentactionreq](https://github.com/ivan0124/MyHandler/wiki/agentactionreq) from `WiseSnail`, 
 
