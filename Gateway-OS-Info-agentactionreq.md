@@ -12,7 +12,7 @@
 	    "osArch":"SnailX86",
 	    "totalPhysMemKB":123,
 	    "macs":"000E40ABCDEF",
-	    "IP":""
+	    "IP":"192.168.0.100"
 	},
 "commCmd":116,
 "requestID":109,
