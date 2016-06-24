@@ -1,6 +1,6 @@
 ![result link](https://github.com/ivan0124/MyHandler/blob/master/image/register_connectivity_capability_20160528.png)
 
-* If JSON message commCmd is `116` and  has `[susiCommData][osInfo][IP]` structure, the value means:
+* If JSON message commCmd is `116`, we know this is gateway os info message. and  has `[susiCommData][osInfo][IP]` structure, the value means:
 <pre>
 Valid IPv4 address: IP base device
 Invalid IPv4 address: None-IP base device
