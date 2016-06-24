@@ -16,7 +16,7 @@ typedef enum {
 } GATEWYA_OS_INFO;
 </pre>
 
-Step2: [[Linked-list]] `node.virtualGatewayDevID` = 
+Step2: because `AgentID`=`0000000E40ABCDEF`,  [[Linked-list]] `node.virtualGatewayDevID` = '0000000E40ABCDEF'
 
 * Noet: copy above JSON format to [JSON viewer](http://jsonviewer.stack.hu/) for checking JSON format
 
