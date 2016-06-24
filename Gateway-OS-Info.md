@@ -8,7 +8,11 @@ Invalid IPv4 address: None-IP base device
 
 * After receiving [/cagent/admin/\<devID\>/agentactionreq](https://github.com/ivan0124/MyHandler/wiki/Gateway-OS-Info-agentactionreq) from `WiseSnail`, 
 
- `IoTGWHandlerV2` add [[Linked-list]] node and save virtual `gateway device ID` and device `IP/None-IP base type`  
+ `IoTGWHandlerV2` add [[Linked-list]] new node.
+
+If node exist, replace it.
+
+Then save virtual `gateway device ID` and device `IP/None-IP base type` in node.  
 
  Please check [[ [Gateway OS Info]: IoTGWHandlerV2 add node and save value]] for detail.
 
