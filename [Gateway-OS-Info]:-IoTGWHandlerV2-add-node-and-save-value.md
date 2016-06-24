@@ -5,6 +5,7 @@
 Below is a example message from WiseSnail for reference:
 ![result link](https://github.com/ivan0124/MyHandler/blob/master/image/20160624_pic_1.png)
 Step1: add [[Linked-list]] node, `node.nodeType` = `TYPE_GATEWAY`
+
 Step2: because it's IP base, [[Linked-list]] `node.virtualGatewayOSInfo` = OS_IP_BASE
 
 `OS_IP_BASE` is defined as below in [MqttHal.h] (https://github.com/ivan0124/MyHandler/blob/master/Yocto/IoTGWHandlerV2/MqttHal.h)
