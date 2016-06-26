@@ -1,4 +1,4 @@
-* The `[susiCommData][infoSpec][IoTGW][WSN][WSN0][bn]` value is `connectivity device ID`
+* The `[susiCommData][data][IoTGW][WSN][WSN0][bn]` value is `connectivity device ID`
 
 `WSN`, `WSN0` can be defined as any name by user.
 
