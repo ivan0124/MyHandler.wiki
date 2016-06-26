@@ -1,19 +1,7 @@
 * Add [[Linked-list]] node, assign belwo values:
 
-**nodeType**=TYPE_GATEWAY
+**nodeType**=TYPE_GATEWAY, value is defined in [[Gateway OS Device Type]]
 ***
-<pre>
-typedef enum {
-        DEVICE_TYPE_UNKNOWN = 0,
-        TYPE_GATEWAY,
-	    TYPE_CONNECTIVITY,
-        TYPE_SENSOR_HUB
-} NODE_TYPE;
-</pre>
-
-***
-
-
 **virtualGatewayDevID** value is from [[Gateway OS Info message: device type]]
 
 ***
