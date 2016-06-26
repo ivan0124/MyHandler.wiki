@@ -5,7 +5,7 @@
 
 * [[Identify Gateway Update message]]
 
-* [[Parse Gateway Capability Register message]]
+* [[Parse Gateway Update message]]
 
 * [[Add Connectivity Info Node]] in [[Linked-list]]
 
