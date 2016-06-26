@@ -1,4 +1,4 @@
-* The `[susiCommData][agentID]` `virtual gateway device ID`
+* The `[susiCommData][agentID]` value is `virtual gateway device ID`
 
 Example message for reference :
 ***
