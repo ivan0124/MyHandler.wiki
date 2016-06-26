@@ -1,5 +1,7 @@
 node.nodeType
+
 node.virtualGatewayDevID
+
 node.virtualGatewayOSInfo
 
 <pre>
