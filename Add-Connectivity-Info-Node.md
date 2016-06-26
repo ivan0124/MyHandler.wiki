@@ -5,7 +5,7 @@
 ***
 **virtualGatewayDevID** value is from [[Gateway Capability Info message: virtual gateway device ID]]
 ***
-**virtualGatewayOSInfo** value is from [[Linked-list]] node which value is assigend in [[Add Gateway OS Info Node]] step
+**virtualGatewayOSInfo** value is from [[Linked-list]] node which value is assigend in [[Add Gateway OS Info Node]] procedure
 ***
 **connectivityDevID** value is from [[Gateway Capability Info message: connectivity device ID]]
 ***
