@@ -29,3 +29,5 @@ typedef enum {
 	OS_IP_BASE
 } GATEWAY_OS_INFO_TYPE;
 </pre>
+
+[[GATEWAY OS DEVICE TYPE]]
