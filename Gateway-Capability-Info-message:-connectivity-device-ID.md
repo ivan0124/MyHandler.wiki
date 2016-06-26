@@ -2,4 +2,4 @@
 
 Example message for reference, `connectivity device ID` is `0007000E40ABCDEF` :
 ***
-![result link](https://github.com/ivan0124/MyHandler/blob/master/image/20160626_pic_8.png)
+![result link](https://github.com/ivan0124/MyHandler/blob/master/image/20160626_pic_9.png)
