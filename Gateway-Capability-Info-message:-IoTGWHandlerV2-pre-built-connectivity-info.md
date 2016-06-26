@@ -1,4 +1,4 @@
-* Example message for reference, `connectivity Info` is :
+* Example message for reference, `connectivity Info` is, the `080027549737` is gateway MAC ethernet address:
 ```json
 {"Info":
     {"e":[
