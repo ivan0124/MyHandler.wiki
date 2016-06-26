@@ -14,4 +14,4 @@
 **connectivityInfo**  value:
 * virtualGatewayOSInfo is `OS_NONE_IP_BASE`, value is from [[Gateway Capability Info message: connectivity info]] 
 
-* virtualGatewayOSInfo is `OS_IP_BASE`, value is from
+* virtualGatewayOSInfo is `OS_IP_BASE`, value is from [[Gateway Capability Info message: IoTGWHandlerV2 pre-built connectivity info]]
