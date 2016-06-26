@@ -12,6 +12,8 @@
 * [[Build Gateway Capability Register Info]] from [[Linked-list]]
 
 
+
+
 * If JSON message has `[susiCommData][infoSpec][IoTGW]` structure, we know it is `Gateway Register` message
 
 * After receiving [/cagent/admin/\<devID\>/agentactionreq](https://github.com/ivan0124/MyHandler/wiki/agentactionreq) from `WiseSnail`, 
