@@ -1,6 +1,6 @@
 * Build `SenHubList` value from all [[Linked-list]] nodes which are added in [[Add Sensor Hub Node ]] procedure.
 
-`SenHubList` example message:
+`SenHubList` example message, value is `0017000E40000000,0017000E40000001`:
 ***
 ```json
 {"IoTGW":
