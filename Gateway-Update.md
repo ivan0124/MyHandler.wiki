@@ -12,15 +12,3 @@
 * [[Build Gateway Update Info]] from [[Linked-list]]
 
 * Update[[Build Gateway Update Info]] to RMM
-
-
-
-
-* If JSON message has `[susiCommData][data][IoTGW]` structure, we know it is `Gateway Update` message
-
-* After receiving [/cagent/admin/\<devID\>/deviceinfo](https://github.com/ivan0124/MyHandler/wiki/deviceinfo) from `WiseSnail`, 
-
- `IoTGWHandlerV2` need to repack connectivity capability for `WiseAgent`.
-
- Please check [[ [Gateway Update]: IoTGWHandlerV2 to WiseAgent]] for detail.
-
