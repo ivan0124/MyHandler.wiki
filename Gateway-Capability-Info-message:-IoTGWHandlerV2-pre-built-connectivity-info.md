@@ -1,0 +1,16 @@
+* Example message for reference, `connectivity Info` is :
+```json
+{"Info":
+    {"e":[
+          {"n":"SenHubList","sv":"","asm":"r"},
+          {"n":"Neighbor","sv":"","asm":"r"},
+          {"n":"Name","sv":"WSN0","asm":"r"}
+         ],
+     "bn":"Info"
+    },
+    "bn":"0007000E40ABCDEF",
+    "ver":1
+}
+```
+***
+![result link](https://github.com/ivan0124/MyHandler/blob/master/image/20160626_pic_12.png)
