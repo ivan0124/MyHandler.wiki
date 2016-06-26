@@ -3,7 +3,7 @@
 ***
 **nodeType**=TYPE_SENSOR_HUB, value is defined in [[Node Type]]
 ***
-**virtualGatewayDevID** value is from [[Gateway Capability Info message: virtual gateway device ID]]
+**virtualGatewayDevID** value is from [[Gateway Update message: virtual gateway device ID]]
 ***
 **virtualGatewayOSInfo** value is from [[Linked-list]] node which value is assigned in [[Add Gateway OS Info Node]] procedure
 ***
