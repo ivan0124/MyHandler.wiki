@@ -12,6 +12,6 @@
 **connectivityType** is from [[Gateway Capability Info message: connectivity type]]
 ***
 **connectivityInfo**  value:
-* virtualGatewayOSInfo=`OS_NONE_IP_BASE`, value is from [[Gateway Capability Info message: connectivity info]] 
+* virtualGatewayOSInfo is `OS_NONE_IP_BASE`, value is from [[Gateway Capability Info message: connectivity info]] 
 
-* virtualGatewayOSInfo=`OS_IP_BASE`, value is from
+* virtualGatewayOSInfo is `OS_IP_BASE`, value is from
