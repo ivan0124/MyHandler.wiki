@@ -1,3 +1,5 @@
+* Add [[Linked-list]] node, assign belwo values:
+
 node.nodeType
 
 node.virtualGatewayDevID
