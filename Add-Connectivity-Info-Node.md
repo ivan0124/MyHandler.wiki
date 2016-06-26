@@ -7,8 +7,8 @@
 ***
 **virtualGatewayOSInfo** value is from [[Gateway OS Info message: device type]]
 ***
-**connectivity device ID** value is from [[Gateway Capability Info message: connectivity device ID]]
+**connectivityDevID** value is from [[Gateway Capability Info message: connectivity device ID]]
 ***
-**connectivity device type** is from [[Gateway Capability Info message: connectivity type]]
+**connectivityType** is from [[Gateway Capability Info message: connectivity type]]
 ***
-**connectivity device Info** is from [[Gateway Capability Info message: connectivity info]]
+**connectivityInfo** is from [[Gateway Capability Info message: connectivity info]]
