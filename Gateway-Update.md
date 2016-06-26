@@ -3,7 +3,7 @@
 * Receiving [/cagent/admin/\<devID\>/deviceinfo](https://github.com/ivan0124/MyHandler/wiki/deviceinfo) from `WiseSnail`, 
 
 
-* [[Identify Gateway Capability Register message]]
+* [[Identify Gateway Update message]]
 
 * [[Parse Gateway Capability Register message]]
 
