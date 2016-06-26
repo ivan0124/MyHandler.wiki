@@ -1,4 +1,4 @@
-* The `[susiCommData][data][IoTGW][WSN][WSN0][Info][e]` value is `connectivity device ID`
+* Find `SenHubList` value from `[susiCommData][data][IoTGW][WSN][WSN0][Info][e]`.
 
 `WSN`, `WSN0` can be defined as any name by user.
 
