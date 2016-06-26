@@ -31,3 +31,4 @@ typedef enum {
 </pre>
 
 [[GATEWAY OS DEVICE TYPE]]
+[[Node Type]]
