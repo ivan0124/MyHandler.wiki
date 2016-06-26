@@ -1,6 +1,5 @@
 `/cagent/admin/<devID>/deviceinfo` MQTT message example from `WiseSnail`:
 
-`None-IP base` example message:
 ```json
 {"susiCommData":{"data":
 {
