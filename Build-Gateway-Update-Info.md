@@ -1,6 +1,6 @@
-* Build `Gateway capability Info` from all [[Linked-list]] nodes which are added in [[Add Connectivity Info Node]] procedure.
+* Build `SenHubList` value from all [[Linked-list]] nodes which are added in [[Add Sensor Hub Node ]] procedure.
 
-`Gateway capability Info` example message:
+`SenHubList` example message:
 ***
 ```json
 {"IoTGW":
