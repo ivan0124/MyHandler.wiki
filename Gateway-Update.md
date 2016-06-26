@@ -7,7 +7,7 @@
 
 * [[Parse Gateway Update message]]
 
-* [[Add Connectivity Info Node]] in [[Linked-list]]
+* [[Add Sensor Hub Node]] in [[Linked-list]]
 
 * [[Build Gateway Capability Register Info]] from [[Linked-list]]
 
