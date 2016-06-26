@@ -1,11 +1,7 @@
 * Add [[Linked-list]] node, assign belwo values:
 
-node.nodeType
-
-node.virtualGatewayDevID
-
-node.virtualGatewayOSInfo
-
+nodeType=TYPE_GATEWAY
+***
 <pre>
 typedef enum {
         DEVICE_TYPE_UNKNOWN = 0,
@@ -14,6 +10,13 @@ typedef enum {
         TYPE_SENSOR_HUB
 } NODE_TYPE;
 </pre>
+
+
+node.virtualGatewayDevID
+
+node.virtualGatewayOSInfo
+
+
 
 <pre>
 typedef enum {
