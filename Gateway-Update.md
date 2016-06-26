@@ -1,6 +1,6 @@
 ![result link](https://github.com/ivan0124/MyHandler/blob/master/image/connectivity_update_flow_20160531_1.png)
 
-* Receiving [/cagent/admin/\<devID\>/agentactionreq](https://github.com/ivan0124/MyHandler/wiki/agentactionreq) from `WiseSnail`, 
+* Receiving [/cagent/admin/\<devID\>/deviceinfo](https://github.com/ivan0124/MyHandler/wiki/deviceinfo) from `WiseSnail`, 
 
 
 * [[Identify Gateway Capability Register message]]
