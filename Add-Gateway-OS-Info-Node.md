@@ -11,12 +11,16 @@ typedef enum {
 } NODE_TYPE;
 </pre>
 
-
-node.virtualGatewayDevID
-
-node.virtualGatewayOSInfo
+***
 
 
+**virtualGatewayDevID** value is from [[Gateway OS Info message: device type]]
+
+***
+
+**virtualGatewayOSInfo** value is from [[Gateway OS Info message: virtual gateway device ID]]
+
+***
 
 <pre>
 typedef enum {
