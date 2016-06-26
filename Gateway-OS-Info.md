@@ -1,5 +1,9 @@
 ![result link](https://github.com/ivan0124/MyHandler/blob/master/image/register_connectivity_capability_20160528.png)
 
+start again.
+* [[Identify Gateway OS Info message]]
+* [[Add Gateway OS Info Node]] in [[Linked-list]]
+
 * If JSON message commCmd is `116`, we know this is gateway os info message. and  has `[susiCommData][osInfo][IP]` structure, the value means:
 <pre>
 Valid IPv4 address: IP base device
