@@ -4,7 +4,7 @@
     {"e":[
           {"n":"SenHubList","sv":"","asm":"r"},
           {"n":"Neighbor","sv":"","asm":"r"},
-          {"n":"Name","sv":"WSN0","asm":"r"}
+          {"n":"Name","sv":"Ethernet","asm":"r"}
          ],
      "bn":"Info"
     },
