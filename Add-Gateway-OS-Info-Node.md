@@ -1,6 +1,6 @@
 * Add [[Linked-list]] node, assign belwo values:
 
-nodeType=TYPE_GATEWAY
+**nodeType**=TYPE_GATEWAY
 ***
 <pre>
 typedef enum {
