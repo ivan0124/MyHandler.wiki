@@ -3,7 +3,7 @@
 * Receiving [/cagent/admin/\<devID\>/agentactionreq](https://github.com/ivan0124/MyHandler/wiki/agentactionreq) from `WiseSnail`, 
 
 
-* [[Identify Gateway OS Info message]]
+* [[Identify Gateway Capability Register message]]
 
 * [[Parse Gateway OS Info message]]
 
