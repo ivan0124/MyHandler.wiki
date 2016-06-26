@@ -30,5 +30,5 @@ typedef enum {
 } GATEWAY_OS_INFO_TYPE;
 </pre>
 
-[[GATEWAY OS DEVICE TYPE]]
+[[Gateway OS Device Type]]
 [[Node Type]]
