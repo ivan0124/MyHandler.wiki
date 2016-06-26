@@ -1,4 +1,5 @@
 * the `[susiCommData][osInfo][IP]` value:
+
 <pre>
 Valid IPv4 address: IP base device
 Invalid IPv4 address: None-IP base device
