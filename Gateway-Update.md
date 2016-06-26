@@ -11,4 +11,4 @@
 
 * [[Build Gateway Update Info]] from [[Linked-list]]
 
-* Update[[Build Gateway Update Info]] to RMM
+* Update [[Build Gateway Update Info]] to RMM
