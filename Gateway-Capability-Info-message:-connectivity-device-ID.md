@@ -1,5 +1,5 @@
-* The `[susiCommData][agentID]` value is `virtual gateway device ID`
+* The `[susiCommData][infoSpec][IoTGW][WSN][WSN0][bn]` value is `connectivity device ID`
 
-Example message for reference, `virtual gateway device ID` is `0000000E40ABCDEF` :
+Example message for reference, `connectivity device ID` is `0007000E40ABCDEF` :
 ***
-![result link](https://github.com/ivan0124/MyHandler/blob/master/image/20160626_pic_7.png)
+![result link](https://github.com/ivan0124/MyHandler/blob/master/image/20160626_pic_8.png)
