@@ -9,4 +9,4 @@
 ***
 **connectivityDevID** value is from [[Gateway Update message: connectivity device ID]]
 ***
-**sensorHubDevID** value is from 
+**sensorHubDevID** value is from [[Gateway Update message: sensor hub device ID]]
