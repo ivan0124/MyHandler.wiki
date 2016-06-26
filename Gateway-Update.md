@@ -9,7 +9,7 @@
 
 * [[Add Sensor Hub Node]] in [[Linked-list]]
 
-* [[Build Gateway Capability Register Info]] from [[Linked-list]]
+* [[Build Gateway Update Info]] from [[Linked-list]]
 
 * Register [[Build Gateway Capability Register Info]] to RMM
 
