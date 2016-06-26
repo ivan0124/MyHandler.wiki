@@ -1,4 +1,4 @@
-* Add [[Linked-list]] node, assign belwo node values:
+* Add [[Linked-list]] node, assign below node values:
 
 ***
 **nodeType**=TYPE_GATEWAY, value is defined in [[Node Type]]
