@@ -11,4 +11,5 @@
 ***
 **connectivityType** is from [[Gateway Capability Info message: connectivity type]]
 ***
-**connectivityInfo** is from [[Gateway Capability Info message: connectivity info]]
+**connectivityInfo** is from
+* [[Gateway Capability Info message: connectivity info]]
