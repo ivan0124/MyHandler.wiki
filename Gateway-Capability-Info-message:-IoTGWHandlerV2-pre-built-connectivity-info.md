@@ -15,4 +15,4 @@ The `connectivity device ID` is 0007+gateway MAC ethernet address(0007+080027549
 }
 ```
 ***
-![result link](https://github.com/ivan0124/MyHandler/blob/master/image/20160626_pic_12.png)
+![result link](https://github.com/ivan0124/MyHandler/blob/master/image/20160626_pic_13.png)
