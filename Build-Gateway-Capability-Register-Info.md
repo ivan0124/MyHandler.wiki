@@ -1,4 +1,4 @@
-* Build `Gateway capability Info` from all [[Linked-list]] node which is added in [[Add Connectivity Info Node]] procedure.
+* Build `Gateway capability Info` from all [[Linked-list]] nodes which are added in [[Add Connectivity Info Node]] procedure.
 
 `Gateway capability Info` example message:
 ***
