@@ -6,14 +6,3 @@
 ***
 **virtualGatewayOSInfo** value is from [[Gateway OS Info message: device type]]
 ***
-
-<pre>
-typedef enum {
-    OS_TYPE_UNKNOWN = 0,
-    OS_NONE_IP_BASE,
-	OS_IP_BASE
-} GATEWAY_OS_INFO_TYPE;
-</pre>
-
-[[Gateway OS Device Type]]
-[[Node Type]]
