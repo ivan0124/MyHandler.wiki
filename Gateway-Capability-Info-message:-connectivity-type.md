@@ -4,4 +4,4 @@
 
 Example message for reference, `connectivity type` is `WSN` :
 ***
-![result link](https://github.com/ivan0124/MyHandler/blob/master/image/20160626_pic_10.png)
+![result link](https://github.com/ivan0124/MyHandler/blob/master/image/20160626_pic_11.png)
