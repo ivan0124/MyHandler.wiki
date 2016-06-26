@@ -1,4 +1,4 @@
-* the `commCmd` `is 116`
+* the `[susiCommData][commCmd]` `is 116`
 
 Reference message example:
 
