@@ -11,7 +11,7 @@
 
 * [[Build Gateway Update Info]] from [[Linked-list]]
 
-* Register [[Build Gateway Capability Register Info]] to RMM
+* Update[[Build Gateway Update Info]] to RMM
 
 
 
