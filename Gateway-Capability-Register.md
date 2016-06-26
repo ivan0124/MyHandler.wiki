@@ -7,7 +7,7 @@
 
 * [[Parse Gateway OS Info message]]
 
-* [[Add Gateway OS Info Node]] in [[Linked-list]]
+* [[Add Connectivity Info Node]] in [[Linked-list]]
 
 
 * If JSON message has `[susiCommData][infoSpec][IoTGW]` structure, we know it is `Gateway Register` message
