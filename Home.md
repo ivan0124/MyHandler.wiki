@@ -4,6 +4,7 @@
 
 Functionality |MQTT broker topic | commCmd 
 ------------ |---------| -------------
+[[HeartBeat]] | /cagent/admin/<devID>/notify
 [[Gateway OS Info]] | [/cagent/admin/\<devID\>/agentactionreq](https://github.com/ivan0124/MyHandler/wiki/Gateway-OS-Info-agentactionreq) | 116
 [[Gateway Capability Register]] | [/cagent/admin/\<devID\>/agentactionreq](https://github.com/ivan0124/MyHandler/wiki/agentactionreq) | 2052
 [[Gateway Update]] | [/cagent/admin/\<devID\>/deviceinfo](https://github.com/ivan0124/MyHandler/wiki/deviceinfo) | 2055
