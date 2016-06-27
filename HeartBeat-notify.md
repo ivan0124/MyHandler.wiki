@@ -1,7 +1,7 @@
-`/cagent/admin/<devID>/agentactionreq` MQTT message example from `WiseSnail`:
+`/cagent/admin/<devID>/notify` MQTT message example from `WiseSnail`:
 ```json
 {
-"hb":{"devID":"0000000E40000001"}
+"hb":{"devID":"0000000E40ABCDEF"}
 }
 ```
 * Noet: copy above JSON format to [JSON viewer](http://jsonviewer.stack.hu/) for checking JSON format
