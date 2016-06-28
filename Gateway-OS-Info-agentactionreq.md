@@ -1,4 +1,6 @@
-`/cagent/admin/<devID>/agentactionreq` MQTT message example from `WiseSnail`:
+Example:
+
+`IoTGWHandlerV2` receive `/cagent/admin/<devID>/agentactionreq` MQTT message from `WiseSnail`:
 ```json
 {"susiCommData":{
 "osInfo":
