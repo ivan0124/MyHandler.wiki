@@ -1,3 +1,7 @@
+[[Update HeartBeat agentcallbackreq]]
+
+[[Update HeartBeat agentactionreq]]
+
 ![result link](https://github.com/ivan0124/MyHandler/blob/master/image/device_relationship.png)
 
 `IoTGWHandlerV2` is a `WiseAgent` plugin which will receive MQTT message from `WiseSnail` and repack message to WiseAgent
