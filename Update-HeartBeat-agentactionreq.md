@@ -4,13 +4,12 @@ Example:
 ```json
 {
     "susiCommData": {
-        "commCmd": 128,
+        "commCmd": 130,
         "handlerName": "general",
-        "heartbeatrate": 60,
+        "result":"SUCCESS",  //or "FALSE"
         "sessionID": "123465"
    }
 }
-
 ```
 * Noet: copy above JSON format to [JSON viewer](http://jsonviewer.stack.hu/) for checking JSON format
 
