@@ -5,6 +5,7 @@
 Functionality |MQTT broker topic | commCmd 
 ------------ |---------| -------------
 [[HeartBeat]] | [/cagent/admin/\<devID\>/notify](https://github.com/ivan0124/MyHandler/wiki/HeartBeat-notify)
+[[Query HeartBeat Parameter]] | |
 [[Re-Connect]] |[/cagent/admin/\<devID\>/agentcallbackreq](https://github.com/ivan0124/MyHandler/wiki/Re-connect-agentcallbackreq) | 125
 [[Gateway OS Info]] | [/cagent/admin/\<devID\>/agentactionreq](https://github.com/ivan0124/MyHandler/wiki/Gateway-OS-Info-agentactionreq) | 116
 [[Gateway Capability Register]] | [/cagent/admin/\<devID\>/agentactionreq](https://github.com/ivan0124/MyHandler/wiki/agentactionreq) | 2052
