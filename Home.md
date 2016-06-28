@@ -1,7 +1,3 @@
-[[Update HeartBeat agentcallbackreq]]
-
-[[Update HeartBeat agentactionreq]]
-
 ![result link](https://github.com/ivan0124/MyHandler/blob/master/image/device_relationship.png)
 
 `IoTGWHandlerV2` is a `WiseAgent` plugin which will receive MQTT message from `WiseSnail` and repack message to WiseAgent
@@ -22,6 +18,3 @@ Functionality |MQTT broker topic | commCmd
 [[Get Connectivity data]] | [/cagent/admin/\<devID\>/agentcallbackreq](https://github.com/ivan0124/MyHandler/wiki/Get_connectivity_data_agentcallbackreq) [/cagent/admin/\<devID\>/agentactionreq](https://github.com/ivan0124/MyHandler/wiki/Get_connectivity_data_agentactionreq) | 523,524
 [[Get SensorHub data]] | [/cagent/admin/\<devID\>/agentcallbackreq](https://github.com/ivan0124/MyHandler/wiki/Get-SensorHub-data_agentcallbackreq) [/cagent/admin/\<devID\>/agentactionreq](https://github.com/ivan0124/MyHandler/wiki/Get-SensorHub-data_agentactionreq) | 523,524
 [[Set SensorHub data]] | [/cagent/admin/\<devID\>/agentcallbackreq](https://github.com/ivan0124/MyHandler/wiki/Set_SensorHub_data_agentcallbackreq) [/cagent/admin/\<devID\>/agentactionreq](https://github.com/ivan0124/MyHandler/wiki/Set_SensorHub_data_agentactionreq) | 525,526
-
-[[Query HeartBeat agentcallbackreq]]
-[[Query HeartBeat agentactionreq]]
