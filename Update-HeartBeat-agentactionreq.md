@@ -6,7 +6,7 @@ Example:
     "susiCommData": {
         "commCmd": 130,
         "handlerName": "general",
-        "result":"SUCCESS",  //or "FALSE"
+        "result":"SUCCESS",
         "sessionID": "123465"
    }
 }
