@@ -4,7 +4,7 @@
 
 Functionality |MQTT broker topic | commCmd 
 ------------ |---------| -------------
-[[Re-Connect]] | | 125
+[[Re-Connect]] |[/cagent/admin/\<devID\>/agentcallbackreq](https://github.com/ivan0124/MyHandler/wiki/Re-connect-agentcallbackreq) | 125
 [[HeartBeat]] | [/cagent/admin/\<devID\>/notify](https://github.com/ivan0124/MyHandler/wiki/HeartBeat-notify)
 [[Gateway OS Info]] | [/cagent/admin/\<devID\>/agentactionreq](https://github.com/ivan0124/MyHandler/wiki/Gateway-OS-Info-agentactionreq) | 116
 [[Gateway Capability Register]] | [/cagent/admin/\<devID\>/agentactionreq](https://github.com/ivan0124/MyHandler/wiki/agentactionreq) | 2052
@@ -16,7 +16,3 @@ Functionality |MQTT broker topic | commCmd
 [[Get Connectivity data]] | [/cagent/admin/\<devID\>/agentcallbackreq](https://github.com/ivan0124/MyHandler/wiki/Get_connectivity_data_agentcallbackreq) [/cagent/admin/\<devID\>/agentactionreq](https://github.com/ivan0124/MyHandler/wiki/Get_connectivity_data_agentactionreq) | 523,524
 [[Get SensorHub data]] | [/cagent/admin/\<devID\>/agentcallbackreq](https://github.com/ivan0124/MyHandler/wiki/Get-SensorHub-data_agentcallbackreq) [/cagent/admin/\<devID\>/agentactionreq](https://github.com/ivan0124/MyHandler/wiki/Get-SensorHub-data_agentactionreq) | 523,524
 [[Set SensorHub data]] | [/cagent/admin/\<devID\>/agentcallbackreq](https://github.com/ivan0124/MyHandler/wiki/Set_SensorHub_data_agentcallbackreq) [/cagent/admin/\<devID\>/agentactionreq](https://github.com/ivan0124/MyHandler/wiki/Set_SensorHub_data_agentactionreq) | 525,526
-
-/cagent/admin/<devID>/agentcallbackreq
-
-[[Re-connect agentcallbackreq]]
