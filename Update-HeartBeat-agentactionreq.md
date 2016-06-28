@@ -1,1 +1,17 @@
-ttt
+Example:
+
+`IoTGWHandlerV2` receive `/cagent/admin/<devID>/agentactionreq` MQTT message from `WiseSnail`:
+```json
+{
+    "susiCommData": {
+        "commCmd": 128,
+        "handlerName": "general",
+        "heartbeatrate": 60,
+        "sessionID": "123465"
+   }
+}
+
+```
+* Noet: copy above JSON format to [JSON viewer](http://jsonviewer.stack.hu/) for checking JSON format
+
+check [[Advantech IoT Sensor Format]] for data format detail 
