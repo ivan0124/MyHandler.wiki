@@ -1,7 +1,5 @@
 Gateway `/cagent/admin/<devID>/agentinfoack` MQTT message example from `WiseSnail`:
 ```json
-SensorHub `/cagent/admin/<devID>/agentinfoack` MQTT message example from `WiseSnail`:
-```json
 {
 	"susiCommData": {
 		"devID": "0000000E4CABCDEF",
