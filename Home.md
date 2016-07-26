@@ -8,7 +8,7 @@ Functionality |MQTT broker topic | commCmd
 [[Query HeartBeat Parameter]] | [/cagent/admin/\<devID\>/agentcallbackreq](https://github.com/ivan0124/MyHandler/wiki/Query-HeartBeat-agentcallbackreq) [/cagent/admin/\<devID\>/agentactionreq](https://github.com/ivan0124/MyHandler/wiki/Query-HeartBeat-agentactionreq) | 127,128
 [[Update HeartBeat Parameter]] | [/cagent/admin/\<devID\>/agentcallbackreq](https://github.com/ivan0124/MyHandler/wiki/Update-HeartBeat-agentcallbackreq) [/cagent/admin/\<devID\>/agentactionreq](https://github.com/ivan0124/MyHandler/wiki/Update-HeartBeat-agentactionreq) | 129,130
 [[Re-Connect]] |[/cagent/admin/\<devID\>/agentcallbackreq](https://github.com/ivan0124/MyHandler/wiki/Re-connect-agentcallbackreq) | 125
-[[Gateway Connect]] | [/cagent/admin/\<devID\>/agentinfoack](https://github.com/ivan0124/MyHandler/wiki/agentinfoack) | 1
+[[Gateway Connect]] | [/cagent/admin/\<devID\>/agentinfoack](https://github.com/ivan0124/MyHandler/wiki/Gateway-agentinfoack) | 1
 [[Gateway OS Info]] | [/cagent/admin/\<devID\>/agentactionreq](https://github.com/ivan0124/MyHandler/wiki/Gateway-OS-Info-agentactionreq) | 116
 [[Gateway Capability Register]] | [/cagent/admin/\<devID\>/agentactionreq](https://github.com/ivan0124/MyHandler/wiki/agentactionreq) | 2052
 [[Gateway Update]] | [/cagent/admin/\<devID\>/deviceinfo](https://github.com/ivan0124/MyHandler/wiki/deviceinfo) | 2055
