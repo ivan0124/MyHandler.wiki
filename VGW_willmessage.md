@@ -1,36 +1,28 @@
 SensorHub `/cagent/admin/<devID>/willmessage` MQTT message example from `WiseSnail`:
 ```json
-{"susiCommData":{"data":
 {
-"SenHub":
-    {"SenData":
-         {"e":[
-                 {"n":"Temperature","v":1.000000},
-                 {"n":"Humidity","v":57.000000},
-                 {"n":"GPIO1","bv":0},
-                 {"n":"GPIO2","bv":0}],
-          "bn":"SenData"
-         },
-     "Info":
-         {"e":[],
-          "bn":"Info"
-         },
-     "Net":
-         {"e":[],
-          "bn":"Net"
-         },
-     "Action":
-         {"e":[],
-          "bn":"Action"
-         },"ver":1
-    }
-},
-"commCmd":2055,
-"requestID":2001,
-"agentID":"0017000E40000001",
-"handlerName":"general",
-"sendTS":160081031
-}}
+	"susiCommData": {
+		"devID": "0000000E40ABCDEF",
+		"parentID": "",
+		"hostname": "IotGW(CDEF)",
+		"sn": "000E40ABCDEF",
+		"mac": "000E40ABCDEF",
+		"version": "3.1.23",
+		"type": "IoTGW",
+		"product": "",
+		"manufacture": "",
+		"account": "",
+		"passwd": "",
+		"status": 0,
+		"commCmd": 1,
+		"requestID": 21,
+		"agentID": "0000000E40ABCDEF",
+		"handlerName": "general",
+		"sendTS": {
+			"$date": 1475731601
+		}
+	}
+}
 ```
 * Noet: copy above JSON format to [JSON viewer](http://jsonviewer.stack.hu/) for checking JSON format
 
