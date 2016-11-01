@@ -1,18 +1,22 @@
 `/cagent/admin/<devID>/agentactionreq` MQTT message example from `WiseSnail`:
 ```json
-{"susiCommData":
 {
-"commCmd":526,
-"handlerName":"SenHub",
-"sessionID":"4DDF0B6DE2773176095F55E8C930507A",
-"sensorInfoList":
-    {"e":[
-	         {"n":"/Info/Name",
-			  "sv":"Success",
-			  "StatusCode":200
-			 }
-		 ]
+	"susiCommData": {
+		"sessionID": "3EB1A2314075A6386FDD54B2B63C8035",
+		"sensorInfoList": {
+			"e": [
+				{
+					"n": "/Info/reset",
+					"sv": "Success",
+					"StatusCode": 200
+				}
+			]
+		},
+		"commCmd": 526,
+		"requestID": 30002,
+		"agentID": "0000080027549749",
+		"handlerName": "IoTGW",
+		"sendTS": 1477967497
 	}
-}
 }
 ```
